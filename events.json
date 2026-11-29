@@ -1,53 +1,13 @@
 [
   {
-    "id": "ig_DgIdVj1DBzm_2026-11-28",
-    "venueId": "101",
-    "venueName": "Frissón",
-    "title": "Listening Session: John Coltrane, A Love Supreme",
-    "date": "2026-11-28",
-    "time": "11:00",
-    "description": "A full-album listening session of John Coltrane's A Love Supreme, guided by Federico Zanghì, marking the centenary of Coltrane's birth.",
-    "source": "https://www.instagram.com/p/DgIdVj1DBzm/"
-  },
-  {
-    "id": "ig_DgKqEDhtyjp_2026-11-28",
-    "venueId": "1",
-    "venueName": "Vetro",
-    "title": "Louis Arnaud Jose x Vetro: Une soirée d'enfer",
-    "date": "2026-11-28",
-    "time": "18:00",
-    "description": "A fiery evening at Vetro with Louis Arnaud Jose cooking over the flames; reservations are required and made via the link in bio.",
-    "source": "https://www.instagram.com/p/DgKqEDhtyjp/"
-  },
-  {
-    "id": "ig_DgIMlzqDaZk_2026-11-28",
-    "venueId": "43",
-    "venueName": "Bar Sogno",
-    "title": "Beaujolais Nouveau Festival with DJ Set by Valerio Moscatelli",
-    "date": "2026-11-28",
-    "time": "19:00",
-    "description": "A weekend celebrating Beaujolais Nouveau, with a preview at Enoteca Il Piccolo on Friday 27 and a festival with a DJ set by Valerio Moscatelli at Bar Sogno on Saturday 28.",
-    "source": "https://www.instagram.com/p/DgIMlzqDaZk/"
-  },
-  {
-    "id": "ig_DgN0MW_MkVz_2026-11-28",
-    "venueId": "72",
-    "venueName": "Prato",
-    "title": "Il Flaco Scivola DJ set: Nave Battente Bandiera Ligure",
-    "date": "2026-11-28",
-    "time": "21:00",
-    "description": "Italian producer and DJ Il Flaco Scivola plays a 21:00–23:30 set at the Prato chiosco, part of the Nave Battente Bandiera Ligure night.",
-    "source": "https://www.instagram.com/reel/DgN0MW_MkVz/"
-  },
-  {
-    "id": "ig_DgNmgvXiPkv_2026-11-29",
+    "id": "ig_DgSooUwhmTp_2026-11-29",
     "venueId": "53",
     "venueName": "Bibo",
-    "title": "Il Primo Brunch firmato Bibo with DJ Set",
+    "title": "Bibo First Brunch & Italian DJ Set",
     "date": "2026-11-29",
     "time": "11:30",
-    "description": "The first brunch signed by Bibo, with a reimagined menu served at the table, followed by an afternoon and evening DJ set featuring _tunes; reservations required.",
-    "source": "https://www.instagram.com/p/DgNmgvXiPkv/"
+    "description": "Bibo's first Sunday brunch with a revisited table menu, followed by an Italian music DJ set from 15:30 to 22:00 at Via Bellinzona 17; reservations via the link in bio.",
+    "source": "https://www.instagram.com/reel/DgSooUwhmTp/"
   },
   {
     "id": "ig_DffMFGMxDNf_2026-11-29",
@@ -180,14 +140,14 @@
     "source": "https://www.instagram.com/p/DgDL9tQRfp4/"
   },
   {
-    "id": "ig_DgPz6_LjYTc_2026-12-02",
+    "id": "ig_DgSukqtja0L_2026-12-02",
     "venueId": "101",
     "venueName": "Frissón",
-    "title": "Frissón 5th Birthday",
+    "title": "Frissón 5th Birthday: Millie McKee DJ Set",
     "date": "2026-12-02",
     "time": "21:00",
-    "description": "Frissón celebrates its fifth birthday with a four-day programme (2-5 December) of DJ sets, listening sessions, talks and guest performances, starting with Millie McKee (UK) on the 2nd.",
-    "source": "https://www.instagram.com/p/DgPz6_LjYTc/"
+    "description": "Frissón celebrates its fifth anniversary with the Rome debut of UK artist and record collector Millie McKee, playing a DJ set from 21:00 to 01:00 at Via Alberto da Giussano 37.",
+    "source": "https://www.instagram.com/p/DgSukqtja0L/"
   },
   {
     "id": "ig_DgP6_ZNiPtg_2026-12-03",
@@ -228,6 +188,16 @@
     "time": "21:00",
     "description": "Stand-up comedy night at Vinificio with Angelo Ritrovato (host), Cecilia Forastieri, Pietro Maccabei, Federica Gambino, Francesco Picchio and Angelo Curci; free entry, but table reservations are recommended.",
     "source": "https://www.instagram.com/p/DgF5mDftcn5/"
+  },
+  {
+    "id": "ig_DgS9BypoBIB_2026-12-05",
+    "venueId": "166",
+    "venueName": "DOT",
+    "title": "DOT Birra: Pan di Tenebre",
+    "date": "2026-12-05",
+    "time": null,
+    "description": "A beer night at DOT with the Pan di Tenebre theme, featuring a 4€ promo on draft beer, a DotLottery with many prizes (with a Pan di Tenebre drink), and live music.",
+    "source": "https://www.instagram.com/p/DgS9BypoBIB/"
   },
   {
     "id": "ig_DgKll2qgsG4_2026-12-05",
