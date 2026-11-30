@@ -1,75 +1,5 @@
 [
   {
-    "id": "ig_DgSooUwhmTp_2026-11-29",
-    "venueId": "53",
-    "venueName": "Bibo",
-    "title": "Bibo First Brunch & Italian DJ Set",
-    "date": "2026-11-29",
-    "time": "11:30",
-    "description": "Bibo's first Sunday brunch with a revisited table menu, followed by an Italian music DJ set from 15:30 to 22:00 at Via Bellinzona 17; reservations via the link in bio.",
-    "source": "https://www.instagram.com/reel/DgSooUwhmTp/"
-  },
-  {
-    "id": "ig_DffMFGMxDNf_2026-11-29",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Tu Sei Balera: Sunday lunch with DJ set and burraco",
-    "date": "2026-11-29",
-    "time": "12:00",
-    "description": "A relaxed Sunday lunch for the over-60s at La Berta, with traditional dishes, old-school dance music, a burraco tournament, prizes and a cotillion, free entry and no reservation needed (burraco requires booking).",
-    "source": "https://www.instagram.com/p/DffMFGMxDNf/"
-  },
-  {
-    "id": "ig_Dfp22tsFSE8_2026-11-29",
-    "venueId": "105",
-    "venueName": "Sorso",
-    "title": "Dal Conero alla Cina",
-    "date": "2026-11-29",
-    "time": "12:00",
-    "description": "A themed lunch at Sorso bar in Rome, hosted by Andrea Sciamanna, with a menu that travels from the Conero coast to China. Reservations are by DM.",
-    "source": "https://www.instagram.com/p/Dfp22tsFSE8/"
-  },
-  {
-    "id": "ig_DgKl5vuApjn_2026-11-29",
-    "venueId": "46",
-    "venueName": "La Mescita",
-    "title": "La Mescita 15th Anniversary",
-    "date": "2026-11-29",
-    "time": "12:00",
-    "description": "A full-day celebration of La Mescita's 15 years with wines from an emerging Gradoli winery, Forno Bianchi sandwiches, and DJ sets from 15:00 to 22:00, with no reservations needed.",
-    "source": "https://www.instagram.com/p/DgKl5vuApjn/"
-  },
-  {
-    "id": "ig_DgKCZTDiJPQ_2026-11-29",
-    "venueId": "119",
-    "venueName": "Folderol",
-    "title": "Pierre Beauger Bottle Opening at Folderol Faidherbe",
-    "date": "2026-11-29",
-    "time": "16:00",
-    "description": "Pierre Beauger opens bottles at Folderol Faidherbe in Paris, paired with Rigmarole pasta, with free entry for consumers and a tasting from 16:00 to 20:00.",
-    "source": "https://www.instagram.com/p/DgKCZTDiJPQ/"
-  },
-  {
-    "id": "ig_DgF3s6eIOCR_2026-11-29",
-    "venueId": "104",
-    "venueName": "Sospeso",
-    "title": "ZERO ZERO OFF",
-    "date": "2026-11-29",
-    "time": "17:00",
-    "description": "A Sunday afternoon event at Sospeso featuring Domaine de la Petit Soeur, Les Maisons Brulees, Officina Consenso, and DJ set by Filippo Loy.",
-    "source": "https://www.instagram.com/p/DgF3s6eIOCR/"
-  },
-  {
-    "id": "ig_DgKRtNlDWkf_2026-11-29",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "Dumpling Party",
-    "date": "2026-11-29",
-    "time": "19:00",
-    "description": "A dumpling night at Vinificio with food from the Dumpling Bar Roma kitchen and a selection of champagne served by the glass, starting at 7pm.",
-    "source": "https://www.instagram.com/p/DgKRtNlDWkf/"
-  },
-  {
     "id": "ig_DfmfVm7DdLN_2026-11-30",
     "venueId": "33",
     "venueName": "Santini",
@@ -118,6 +48,16 @@
     "time": "20:30",
     "description": "A tasting with winemaker Piero Macciocca of La Visciola in Piglio, who will share his story and pour his wines and the wines that shaped his path, at 90 euros per person with limited, booking-only seats.",
     "source": "https://www.instagram.com/p/DgIEs0QjaL5/"
+  },
+  {
+    "id": "ig_DgVGiuEDBjV_2026-12-01",
+    "venueId": "101",
+    "venueName": "Frissón",
+    "title": "Vigneróns with Panevino",
+    "date": "2026-12-01",
+    "time": "19:00",
+    "description": "Episode 4 of the Vigneróns wine series welcomes Panevino, a small natural winery from Nurri, Sardinia, for a tasting evening; reservations are through the link in bio.",
+    "source": "https://www.instagram.com/p/DgVGiuEDBjV/"
   },
   {
     "id": "ig_DgPhcYAnO6j_2026-12-02",
@@ -208,6 +148,16 @@
     "time": "12:00",
     "description": "Eroi della Pizza's bread heads to Casina del Salvi on the Celio for a lunch with seven bruschette, one for each of Rome's seven hills, plus a glass of wine, served until 4 PM.",
     "source": "https://www.instagram.com/p/DgKll2qgsG4/"
+  },
+  {
+    "id": "ig_DgVcseXBV8r_2026-12-05",
+    "venueId": "145",
+    "venueName": "Spigolo",
+    "title": "Christmas Open Spritz",
+    "date": "2026-12-05",
+    "time": "20:00",
+    "description": "An all-you-can-drink spritz night from 8 to 10 pm, offered as a Christmas gift from the venue.",
+    "source": "https://www.instagram.com/p/DgVcseXBV8r/"
   },
   {
     "id": "ig_Df9hkbnDMdn_2026-12-06",
