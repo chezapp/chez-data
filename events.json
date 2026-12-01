@@ -1,5 +1,15 @@
 [
   {
+    "id": "ig_DgX9NntoGwG_2026-12-01",
+    "venueId": "299",
+    "venueName": "Warpigs",
+    "title": "alltband, bitedownmusic & avralizemusic live at Pumpehuset",
+    "date": "2026-12-01",
+    "time": null,
+    "description": "A metal triple bill featuring alltband, bitedownmusic and avralizemusic plays at Pumpehuset, following the bands' visit to Warpigs.",
+    "source": "https://www.instagram.com/p/DgX9NntoGwG/"
+  },
+  {
     "id": "ig_DgVGiuEDBjV_2026-12-01",
     "venueId": "101",
     "venueName": "Frissón",
@@ -18,6 +28,16 @@
     "time": null,
     "description": "Palermitan chef Pietro La Rosa takes over the Ruma kitchen every evening from December 2 to 13, reinterpreting the restaurant's buffalo cheeses and meat from the lamaremmana_caseificio farm.",
     "source": "https://www.instagram.com/p/DgPhcYAnO6j/"
+  },
+  {
+    "id": "ig_DgVKeP-lYvl_2026-12-02",
+    "venueId": "298",
+    "venueName": "Mikkeller Bar",
+    "title": "Hops & Yarn: Knit and Craft Club",
+    "date": "2026-12-02",
+    "time": "16:00",
+    "description": "A weekly drop-in knit and craft club at Mikkeller Bar Viktoriagade, open to all levels, where crafters get 10% off selected beers and sodas.",
+    "source": "https://www.instagram.com/p/DgVKeP-lYvl/"
   },
   {
     "id": "ig_DgXWxiUx3z7_2026-12-02",
@@ -180,6 +200,16 @@
     "source": "https://www.instagram.com/p/DgS9BypoBIB/"
   },
   {
+    "id": "ig_DgRiOvjoEo5_2026-12-05",
+    "venueId": "301",
+    "venueName": "Mojo Blues Bar",
+    "title": "PLADEMARKED Record Fair at Mojo Blues Bar",
+    "date": "2026-12-05",
+    "time": "11:00",
+    "description": "A small record fair where a group of vinyl enthusiasts sells used records in all genres, plus signed releases from artists linked to MOJO, from 11:00 to 15:00.",
+    "source": "https://www.instagram.com/p/DgRiOvjoEo5/"
+  },
+  {
     "id": "ig_DgKll2qgsG4_2026-12-05",
     "venueId": "49",
     "venueName": "Eroi della Pizza",
@@ -320,6 +350,16 @@
     "source": "https://www.instagram.com/reel/DgVSNP6IXpG/"
   },
   {
+    "id": "ig_DgVEeeljes__2026-12-31",
+    "venueId": "276",
+    "venueName": "Den Vandrette",
+    "title": "New Year's Eve Dinner",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A New Year's Eve dinner at Den Vandrette in Copenhagen with oysters, lobster, fine wines and fireworks by the canal, priced at 795 DKK.",
+    "source": "https://www.instagram.com/p/DgVEeeljes_/"
+  },
+  {
     "id": "ig_DgX2QYqiTjR_2026-12-31",
     "venueId": "380",
     "venueName": "Little Red Door",
@@ -328,5 +368,45 @@
     "time": "22:00",
     "description": "A New Year's Eve celebration with a tasting journey through AGRI/CULTURE II, including a champagne toast at midnight, bookable via the link in bio.",
     "source": "https://www.instagram.com/p/DgX2QYqiTjR/"
+  },
+  {
+    "id": "ig_DgRj7Q7ot-o_2027-02-07",
+    "venueId": "302",
+    "venueName": "Jazzhus Montmartre",
+    "title": "Bo Stief Musikorkester - Den Evige Drøm",
+    "date": "2027-02-07",
+    "time": "15:00",
+    "description": "A Sunday matinee concert at Jazzhus Montmartre, part of the Winter Jazz festival, where bass legend Bo Stief performs with four younger musicians he has mentored.",
+    "source": "https://www.instagram.com/reel/DgRj7Q7ot-o/"
+  },
+  {
+    "id": "ig_DgUIz5dheq8_2027-02-10",
+    "venueId": "302",
+    "venueName": "Jazzhus Montmartre",
+    "title": "MUSViT live at Jazzhus Montmartre",
+    "date": "2027-02-10",
+    "time": "20:00",
+    "description": "The Danish-Swedish jazz quartet MUSViT, winners of the 2024 JazzDanmark competition and named New Jazz Name of the Year at DMA Jazz 2025, returns to Jazzhus Montmartre for a live show blending hip hop, New York jazz, Nordic jazz and free jazz.",
+    "source": "https://www.instagram.com/reel/DgUIz5dheq8/"
+  },
+  {
+    "id": "ig_DgZSXxnOE6b_2027-05-27",
+    "venueId": "302",
+    "venueName": "Jazzhus Montmartre",
+    "title": "Champian Fulton Quartet",
+    "date": "2027-05-27",
+    "time": "20:00",
+    "description": "Singer and pianist Champian Fulton brings her quartet to Jazzhus Montmartre in Copenhagen for an evening of swinging classic jazz standards.",
+    "source": "https://www.instagram.com/reel/DgZSXxnOE6b/"
+  },
+  {
+    "id": "ig_DgXWcIbOntm_2027-06-11",
+    "venueId": "302",
+    "venueName": "Jazzhus Montmartre",
+    "title": "Jan Harbeck Quartet",
+    "date": "2027-06-11",
+    "time": "20:00",
+    "description": "Danish tenor saxophonist Jan Harbeck and his quartet play warm, acoustic jazz at Jazzhus Montmartre on June 11 and 12, 2027, with no microphones.",
+    "source": "https://www.instagram.com/reel/DgXWcIbOntm/"
   }
 ]
