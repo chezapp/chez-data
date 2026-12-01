@@ -40,6 +40,16 @@
     "source": "https://www.instagram.com/p/DgXeOdKNQO8/"
   },
   {
+    "id": "ig_DgXtuOAjRk4_2026-12-02",
+    "venueId": "393",
+    "venueName": "Le Baiser Salé",
+    "title": "Mario Canonge & Michel Zenino",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "description": "Concert by Mario Canonge & Michel Zenino at 7 pm, followed by the Laurent Fickelson Trio's 'Tyner's Legacy' tribute to McCoy Tyner with Sylvain Beuf at 9 pm, part of the week's programme at Le Baiser Salé.",
+    "source": "https://www.instagram.com/p/DgXtuOAjRk4/"
+  },
+  {
     "id": "ig_DgSukqtja0L_2026-12-02",
     "venueId": "101",
     "venueName": "Frissón",
@@ -100,14 +110,14 @@
     "source": "https://www.instagram.com/p/DgYerEZkZGW/"
   },
   {
-    "id": "ig_DgHldgWCDPy_2026-12-03",
+    "id": "ig_DgXysbkIrmE_2026-12-03",
     "venueId": "128",
     "venueName": "Moonshiner",
-    "title": "December Live Music Lineup",
+    "title": "Live Music Every Thursday",
     "date": "2026-12-03",
     "time": "20:30",
-    "description": "A monthly live music series with a different musician every Thursday in December, starting with Marta dell'Anno e il suo gruppo on December 3, followed by Ljuba de Angelis Ensemble on December 10 and Sam Ghezzi on December 17.",
-    "source": "https://www.instagram.com/p/DgHldgWCDPy/"
+    "description": "A different live band takes over the Moonshiner every Thursday from 8:30 PM, and this listing refers to the next Thursday after the post.",
+    "source": "https://www.instagram.com/reel/DgXysbkIrmE/"
   },
   {
     "id": "ig_DgF5mDftcn5_2026-12-03",
@@ -200,6 +210,16 @@
     "source": "https://www.instagram.com/p/DgXe0QoNrq5/"
   },
   {
+    "id": "ig_DgYGFtYERRz_2026-12-08",
+    "venueId": "387",
+    "venueName": "Cravan",
+    "title": "In Good Company: ODO NYC x CRAVAN Cocktail Pairing Dinner",
+    "date": "2026-12-08",
+    "time": null,
+    "description": "A one-night dinner where the team from two-Michelin-starred ODO New York presents a menu by Kazuki Miyata, paired with cocktails by Franck Audoux.",
+    "source": "https://www.instagram.com/p/DgYGFtYERRz/"
+  },
+  {
     "id": "ig_DgFyTujxMIY_2026-12-08",
     "venueId": "97",
     "venueName": "Gastromario",
@@ -238,5 +258,15 @@
     "time": null,
     "description": "A special New Year's Eve dinner with a set menu (80 € per person, drinks excluded), lasting until midnight with a toast to the new year; table reservations required.",
     "source": "https://www.instagram.com/p/DgX5IX1mRDA/"
+  },
+  {
+    "id": "ig_DgX2QYqiTjR_2026-12-31",
+    "venueId": "380",
+    "venueName": "Little Red Door",
+    "title": "New Year's Eve Celebration at Little Red Door",
+    "date": "2026-12-31",
+    "time": "22:00",
+    "description": "A New Year's Eve celebration with a tasting journey through AGRI/CULTURE II, including a champagne toast at midnight, bookable via the link in bio.",
+    "source": "https://www.instagram.com/p/DgX2QYqiTjR/"
   }
 ]
