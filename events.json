@@ -1,55 +1,5 @@
 [
   {
-    "id": "ig_DfmfVm7DdLN_2026-11-30",
-    "venueId": "33",
-    "venueName": "Santini",
-    "title": "Pizza, Trippa & Rock'n'Roll: four-hands dinner Santini x Glory Pop",
-    "date": "2026-11-30",
-    "time": null,
-    "description": "A four-hands tasting dinner at Santini in Rome, where the kitchens of Santini and Glory Pop Milano alternate courses across a menu built around pizza in all its forms.",
-    "source": "https://www.instagram.com/p/DfmfVm7DdLN/"
-  },
-  {
-    "id": "ig_DgNqDuKtiIE_2026-11-30",
-    "venueId": "156",
-    "venueName": "Les Oeillets",
-    "title": "Latin America-themed night with Agustina Medina & Zoé",
-    "date": "2026-11-30",
-    "time": "18:00",
-    "description": "Chef Agustina Medina hosts a Latin America-themed evening at Les Oeillets, joined by her friend Zoé (zoebordess), starting from 6 pm.",
-    "source": "https://www.instagram.com/p/DgNqDuKtiIE/"
-  },
-  {
-    "id": "ig_DgQbbOgHLF-_2026-11-30",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "0% ADDED at Vinificio feat. ZEROZERO",
-    "date": "2026-11-30",
-    "time": "18:00",
-    "description": "A wine bar evening at Vinificio in Piazza dell'Emporio, Rome, with ZEROZERO and winemakers Juan Ramon Escoda, Laureano Serres, Nuria Renom, Oriol Artigas, Claudiu Dumea and Peter Kozma pouring at the bar.",
-    "source": "https://www.instagram.com/p/DgQbbOgHLF-/"
-  },
-  {
-    "id": "ig_DgKvkfaxQ-W_2026-11-30",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Working Film – Laboratorio Popolare di Cinema",
-    "date": "2026-11-30",
-    "time": "19:30",
-    "description": "An open people's film workshop at La Berta where anyone can pitch an unmade film idea, held every other Monday with guests including Hleb Papou and Phaim Bhuiyan on November 30 and Leonardo D'Agostini and Maria Tilli on December 14.",
-    "source": "https://www.instagram.com/p/DgKvkfaxQ-W/"
-  },
-  {
-    "id": "ig_DgIEs0QjaL5_2026-11-30",
-    "venueId": "106",
-    "venueName": "Vigneto",
-    "title": "Degustazioni dal Basso: Piero Macciocca (La Visciola)",
-    "date": "2026-11-30",
-    "time": "20:30",
-    "description": "A tasting with winemaker Piero Macciocca of La Visciola in Piglio, who will share his story and pour his wines and the wines that shaped his path, at 90 euros per person with limited, booking-only seats.",
-    "source": "https://www.instagram.com/p/DgIEs0QjaL5/"
-  },
-  {
     "id": "ig_DgVGiuEDBjV_2026-12-01",
     "venueId": "101",
     "venueName": "Frissón",
@@ -70,14 +20,24 @@
     "source": "https://www.instagram.com/p/DgPhcYAnO6j/"
   },
   {
-    "id": "ig_DgDL9tQRfp4_2026-12-02",
+    "id": "ig_DgXWxiUx3z7_2026-12-02",
     "venueId": "9",
     "venueName": "La Berta",
-    "title": "Is Protesting Still a Right?",
+    "title": "Protestare è ancora un diritto? (Is Protest Still a Right?)",
     "date": "2026-12-02",
     "time": "19:00",
-    "description": "A public talk at La Berta in Rome on the state of the right to protest in Italy, with Paola Bevere (HUB4DEFENDERS), Camilla Siliotti (A Buon Diritto), Stefania N'Kombo José Teresa (Lunaria), moderated by journalist Annalisa Camilli.",
-    "source": "https://www.instagram.com/p/DgDL9tQRfp4/"
+    "description": "A public debate at La Berta in Rome on the state of the right to protest in Italy, featuring Paola Bevere, Camilla Siliotti, Stefania N'Kombo José Teresa, and journalist Annalisa Camilli.",
+    "source": "https://www.instagram.com/p/DgXWxiUx3z7/"
+  },
+  {
+    "id": "ig_DgXeOdKNQO8_2026-12-02",
+    "venueId": "52",
+    "venueName": "Run by Nuns",
+    "title": "Drawn After Dark: Paint & Sip with Martina",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "description": "An evening of painting and sipping wine at Run by Nuns, led by Martina of colorisumarte, with all materials included for €25 per person (one drink minimum, paid separately).",
+    "source": "https://www.instagram.com/p/DgXeOdKNQO8/"
   },
   {
     "id": "ig_DgSukqtja0L_2026-12-02",
@@ -100,6 +60,16 @@
     "source": "https://www.instagram.com/p/DgP6_ZNiPtg/"
   },
   {
+    "id": "ig_DgXyR_EsAy1_2026-12-03",
+    "venueId": "68",
+    "venueName": "Slargo",
+    "title": "Slargo 3rd Anniversary",
+    "date": "2026-12-03",
+    "time": "18:00",
+    "description": "Slargo celebrates its third anniversary with the community, with drinks, music and a party open to everyone.",
+    "source": "https://www.instagram.com/p/DgXyR_EsAy1/"
+  },
+  {
     "id": "ig_DgNYMfVgsDP_2026-12-03",
     "venueId": "86",
     "venueName": "Tulipane",
@@ -108,6 +78,26 @@
     "time": "19:00",
     "description": "An evening at Tulipane with anthropomorphic breads, small plates, good wine, a DJ set, and Mirko's Culetti.",
     "source": "https://www.instagram.com/p/DgNYMfVgsDP/"
+  },
+  {
+    "id": "ig_DgYL-LKRcxZ_2026-12-03",
+    "venueId": "9",
+    "venueName": "La Berta",
+    "title": "Luzy L - Window Crew Indoor Edition",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "description": "Luzy L opens the winter groove cycle at La Berta with a vinyl set of original 45s and 33s, covering film soundtracks, TV tunes, Latin grooves, bossa nova, boogaloo and French ye-ye.",
+    "source": "https://www.instagram.com/p/DgYL-LKRcxZ/"
+  },
+  {
+    "id": "ig_DgYerEZkZGW_2026-12-03",
+    "venueId": "140",
+    "venueName": "Emerald's",
+    "title": "Dinner Club #Chapter 2: Scrocchia",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "description": "An exclusive tasting dinner where Roman street food by guest chef Scrocchia is paired with signature cocktails, with live music by Emanuele Vesci & Carola Jasmine.",
+    "source": "https://www.instagram.com/p/DgYerEZkZGW/"
   },
   {
     "id": "ig_DgHldgWCDPy_2026-12-03",
@@ -128,6 +118,16 @@
     "time": "21:00",
     "description": "Stand-up comedy night at Vinificio with Angelo Ritrovato (host), Cecilia Forastieri, Pietro Maccabei, Federica Gambino, Francesco Picchio and Angelo Curci; free entry, but table reservations are recommended.",
     "source": "https://www.instagram.com/p/DgF5mDftcn5/"
+  },
+  {
+    "id": "ig_DgYOM_OAl_B_2026-12-04",
+    "venueId": "69",
+    "venueName": "Al Sospiro",
+    "title": "PRE-VINÀMICO",
+    "date": "2026-12-04",
+    "time": "19:30",
+    "description": "A pre-event evening at Al Sospiro where natural winemakers from agricola.pizzillo and mariaernestaberucci.wines pour their wines and chat with guests, ahead of the VI edizione of vinamico_roma.",
+    "source": "https://www.instagram.com/p/DgYOM_OAl_B/"
   },
   {
     "id": "ig_DgS9BypoBIB_2026-12-05",
@@ -160,6 +160,16 @@
     "source": "https://www.instagram.com/p/DgVcseXBV8r/"
   },
   {
+    "id": "ig_DgXUJKRA9cK_2026-12-06",
+    "venueId": "94",
+    "venueName": "Ruma",
+    "title": "OK. x RUMA & Special Guest Skilpad: X-Mas Pop-Up",
+    "date": "2026-12-06",
+    "time": "11:00",
+    "description": "A Sunday X-Mas pop-up with ceramics and knitwear from OK. Concept Store and jewelry by Skilpad, plus a special menu, wine and ice cream.",
+    "source": "https://www.instagram.com/p/DgXUJKRA9cK/"
+  },
+  {
     "id": "ig_Df9hkbnDMdn_2026-12-06",
     "venueId": "5",
     "venueName": "33 Giri",
@@ -180,6 +190,16 @@
     "source": "https://www.instagram.com/p/DgLEgtNEZeP/"
   },
   {
+    "id": "ig_DgXe0QoNrq5_2026-12-07",
+    "venueId": "103",
+    "venueName": "Vinificio",
+    "title": "We Love Radio Groovy Monday at Vinificio",
+    "date": "2026-12-07",
+    "time": "18:00",
+    "description": "A free-entry Monday night of soul, funk and house records spun by Delphi, DJ Baro and Cot Rock, alongside food and wines at Vinificio (table reservations recommended).",
+    "source": "https://www.instagram.com/p/DgXe0QoNrq5/"
+  },
+  {
     "id": "ig_DgFyTujxMIY_2026-12-08",
     "venueId": "97",
     "venueName": "Gastromario",
@@ -188,5 +208,35 @@
     "time": "11:30",
     "description": "A special walk-in brunch (no reservations needed) from 11:30 to 15:00, with small plates, wine, spritz, and the bakery's breads and cakes.",
     "source": "https://www.instagram.com/p/DgFyTujxMIY/"
+  },
+  {
+    "id": "ig_DgXYgyqFPAo_2026-12-13",
+    "venueId": "33",
+    "venueName": "Santini",
+    "title": "Four-Hands Dinner: Nonna Pia x Santini",
+    "date": "2026-12-13",
+    "time": "20:30",
+    "description": "A four-hands dinner at Santini in Rome, where chefs from Nonna Pia and Santini cook a menu built around familiar family recipes and the importance of grandmothers in both kitchens.",
+    "source": "https://www.instagram.com/p/DgXYgyqFPAo/"
+  },
+  {
+    "id": "ig_DgXP7ptgaUm_2026-12-25",
+    "venueId": "54",
+    "venueName": "Caligola",
+    "title": "Christmas Lunch at Caligola",
+    "date": "2026-12-25",
+    "time": null,
+    "description": "A traditional Christmas lunch at Caligola with set courses such as tortellini in brodo, abbacchio al tegame and panettone with mascarpone cream, priced at €60 per person, drinks excluded.",
+    "source": "https://www.instagram.com/p/DgXP7ptgaUm/"
+  },
+  {
+    "id": "ig_DgX5IX1mRDA_2026-12-31",
+    "venueId": "29",
+    "venueName": "Osteria della Parola",
+    "title": "New Year's Eve Dinner at Osteria della Parola",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A special New Year's Eve dinner with a set menu (80 € per person, drinks excluded), lasting until midnight with a toast to the new year; table reservations required.",
+    "source": "https://www.instagram.com/p/DgX5IX1mRDA/"
   }
 ]
