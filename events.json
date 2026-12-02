@@ -70,6 +70,16 @@
     "source": "https://www.instagram.com/p/DgXFMcpuhGc/"
   },
   {
+    "id": "ig_DgagjCwMDSW_2026-12-02",
+    "venueId": "301",
+    "venueName": "Mojo Blues Bar",
+    "title": "Frelserne with simonorregaard, yurienoo and mathiasheepedersen",
+    "date": "2026-12-02",
+    "time": "21:00",
+    "description": "A Wednesday night show featuring Frelserne, simonorregaard, yurienoo and mathiasheepedersen, with free entry.",
+    "source": "https://www.instagram.com/p/DgagjCwMDSW/"
+  },
+  {
     "id": "ig_DgamcndJ9MN_2026-12-03",
     "venueId": "144",
     "venueName": "Bauhaus",
@@ -360,6 +370,16 @@
     "source": "https://www.instagram.com/p/DgFyTujxMIY/"
   },
   {
+    "id": "ig_DgamwQSD4-0_2026-12-08",
+    "venueId": "287",
+    "venueName": "Lidkoeb",
+    "title": "Community Pub Quiz at Lidkoeb",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "description": "Copenhagen's favorite pub quiz returns to Lidkoeb in Vesterbro, with teams of up to six competing in trivia, music, and puzzles for prizes, free entry, and booking via the link in bio.",
+    "source": "https://www.instagram.com/p/DgamwQSD4-0/"
+  },
+  {
     "id": "ig_DgZ2UASEdo8_2026-12-10",
     "venueId": "74",
     "venueName": "Sacro",
@@ -500,14 +520,24 @@
     "source": "https://www.instagram.com/p/DgX2QYqiTjR/"
   },
   {
-    "id": "ig_DgRj7Q7ot-o_2027-02-07",
+    "id": "ig_Dgb3HZoBNoF_2027-02-01",
     "venueId": "302",
     "venueName": "Jazzhus Montmartre",
-    "title": "Bo Stief Musikorkester - Den Evige Drøm",
+    "title": "Magnus Carlson & The Moon Ray Quintet",
+    "date": "2027-02-01",
+    "time": null,
+    "description": "Swedish singer Magnus Carlson, formerly of Weeping Willows, performs with his band The Moon Ray Quintet at Jazzhus Montmartre on 1 and 2 February 2027.",
+    "source": "https://www.instagram.com/reel/Dgb3HZoBNoF/"
+  },
+  {
+    "id": "ig_Dgar_vilMWm_2027-02-07",
+    "venueId": "302",
+    "venueName": "Jazzhus Montmartre",
+    "title": "Bo Stief's Evige Drøm",
     "date": "2027-02-07",
     "time": "15:00",
-    "description": "A Sunday matinee concert at Jazzhus Montmartre, part of the Winter Jazz festival, where bass legend Bo Stief performs with four younger musicians he has mentored.",
-    "source": "https://www.instagram.com/reel/DgRj7Q7ot-o/"
+    "description": "Bass legend Bo Stief performs with four young musicians at Jazzhus Montmartre as an extra concert during the Winter Jazz Festival.",
+    "source": "https://www.instagram.com/reel/Dgar_vilMWm/"
   },
   {
     "id": "ig_DgUIz5dheq8_2027-02-10",
