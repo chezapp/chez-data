@@ -1,25 +1,5 @@
 [
   {
-    "id": "ig_DgX9NntoGwG_2026-12-01",
-    "venueId": "299",
-    "venueName": "Warpigs",
-    "title": "alltband, bitedownmusic & avralizemusic live at Pumpehuset",
-    "date": "2026-12-01",
-    "time": null,
-    "description": "A metal triple bill featuring alltband, bitedownmusic and avralizemusic plays at Pumpehuset, following the bands' visit to Warpigs.",
-    "source": "https://www.instagram.com/p/DgX9NntoGwG/"
-  },
-  {
-    "id": "ig_DgVGiuEDBjV_2026-12-01",
-    "venueId": "101",
-    "venueName": "Frissón",
-    "title": "Vigneróns with Panevino",
-    "date": "2026-12-01",
-    "time": "19:00",
-    "description": "Episode 4 of the Vigneróns wine series welcomes Panevino, a small natural winery from Nurri, Sardinia, for a tasting evening; reservations are through the link in bio.",
-    "source": "https://www.instagram.com/p/DgVGiuEDBjV/"
-  },
-  {
     "id": "ig_DgPhcYAnO6j_2026-12-02",
     "venueId": "94",
     "venueName": "Ruma",
@@ -90,6 +70,16 @@
     "source": "https://www.instagram.com/p/DgXFMcpuhGc/"
   },
   {
+    "id": "ig_DgamcndJ9MN_2026-12-03",
+    "venueId": "144",
+    "venueName": "Bauhaus",
+    "title": "DIFFUSIONE at /BAUHAUS",
+    "date": "2026-12-03",
+    "time": null,
+    "description": "The monthly DIFFUSIONE listening-room night at /BAUHAUS in Garbatella, where Maurizio Suriano, Oscar and Zaneta take turns on the decks, each bringing their own selection.",
+    "source": "https://www.instagram.com/p/DgamcndJ9MN/"
+  },
+  {
     "id": "ig_DgP6_ZNiPtg_2026-12-03",
     "venueId": "6",
     "venueName": "Punto Fermo",
@@ -158,6 +148,26 @@
     "time": "21:00",
     "description": "Stand-up comedy night at Vinificio with Angelo Ritrovato (host), Cecilia Forastieri, Pietro Maccabei, Federica Gambino, Francesco Picchio and Angelo Curci; free entry, but table reservations are recommended.",
     "source": "https://www.instagram.com/p/DgF5mDftcn5/"
+  },
+  {
+    "id": "ig_DgZ8tiriPkX_2026-12-04",
+    "venueId": "53",
+    "venueName": "Bibo",
+    "title": "Bibo's 2nd Anniversary",
+    "date": "2026-12-04",
+    "time": null,
+    "description": "Bibo celebrates its second birthday on Friday, December 4, with a get-together for everyone, details in the rest of the post.",
+    "source": "https://www.instagram.com/p/DgZ8tiriPkX/"
+  },
+  {
+    "id": "ig_DgaGGAqo1QW_2026-12-04",
+    "venueId": "73",
+    "venueName": "Mangiadischi Vineria",
+    "title": "Pre-Vinàmico with Giulia Gonella and Cooperativa Jazzìle",
+    "date": "2026-12-04",
+    "time": "18:30",
+    "description": "An evening at Mangiadischi Vineria to meet winemakers Giulia Gonella and Cooperativa Jazzìle, taste their wines, and enjoy special prices on glasses.",
+    "source": "https://www.instagram.com/p/DgaGGAqo1QW/"
   },
   {
     "id": "ig_DgYOM_OAl_B_2026-12-04",
@@ -290,6 +300,36 @@
     "source": "https://www.instagram.com/p/DgXe0QoNrq5/"
   },
   {
+    "id": "ig_DgaoArVjHxJ_2026-12-07",
+    "venueId": "72",
+    "venueName": "Prato",
+    "title": "PRATO X BATU",
+    "date": "2026-12-07",
+    "time": "18:00",
+    "description": "A Monday night at Via Monti Lepini 6 with house records by Prato and wine and tapas by Batu, running from 6 to 11 pm.",
+    "source": "https://www.instagram.com/p/DgaoArVjHxJ/"
+  },
+  {
+    "id": "ig_DgawsaaETrE_2026-12-07",
+    "venueId": "51",
+    "venueName": "Faro",
+    "title": "Jingle Buns",
+    "date": "2026-12-07",
+    "time": "19:00",
+    "description": "A four-hands collaboration between Faro and Manero, with a special bunettone-themed menu featuring a savory bun-panettone burger, homemade sauces (including a vegetarian option), and a raffle.",
+    "source": "https://www.instagram.com/p/DgawsaaETrE/"
+  },
+  {
+    "id": "ig_DgZxfTzl5ry_2026-12-07",
+    "venueId": "8",
+    "venueName": "Fischio",
+    "title": "Cantina Pipistrello · Wine Tasting",
+    "date": "2026-12-07",
+    "time": "19:30",
+    "description": "A tasting of eight wines, including five served blind and a surprise special guest, with a small food pairing; guests meet at Fischio at 19:30 and then walk together to Cantina Pipistrello, and reservations are required via WhatsApp.",
+    "source": "https://www.instagram.com/p/DgZxfTzl5ry/"
+  },
+  {
     "id": "ig_DgYGFtYERRz_2026-12-08",
     "venueId": "387",
     "venueName": "Cravan",
@@ -310,6 +350,16 @@
     "source": "https://www.instagram.com/p/DgFyTujxMIY/"
   },
   {
+    "id": "ig_DgZ2UASEdo8_2026-12-10",
+    "venueId": "74",
+    "venueName": "Sacro",
+    "title": "Locanda Buglioni x Sacro: Four-Handed Dinner",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "description": "A four-handed à la carte dinner at Sacro with chefs from Locanda Buglioni and Sacro, paired with wines from the Buglioni cellar, as part of the Locanda Winter Tour.",
+    "source": "https://www.instagram.com/p/DgZ2UASEdo8/"
+  },
+  {
     "id": "ig_DgXYgyqFPAo_2026-12-13",
     "venueId": "33",
     "venueName": "Santini",
@@ -320,6 +370,26 @@
     "source": "https://www.instagram.com/p/DgXYgyqFPAo/"
   },
   {
+    "id": "ig_DgaviVcgUb1_2026-12-20",
+    "venueId": "145",
+    "venueName": "Spigolo",
+    "title": "Xmas Bazaar",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "description": "A Christmas market at Spigolo, Piazza Giovanni Cagliero 4, with pop-up stalls from fallo.colcuore, bebo_lab, tomart, karukera, hulapop, cinque ceramica and ceresilvae, plus tarot readings and live pet portraits, from 12:00 to 20:00.",
+    "source": "https://www.instagram.com/p/DgaviVcgUb1/"
+  },
+  {
+    "id": "ig_DgZgGcQIq96_2026-12-23",
+    "venueId": "48",
+    "venueName": "Concreto",
+    "title": "Tanti Auguri Concreto +2",
+    "date": "2026-12-23",
+    "time": "18:00",
+    "description": "A special celebration evening marking Concreto's second anniversary, held alongside the holiday schedule.",
+    "source": "https://www.instagram.com/p/DgZgGcQIq96/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -328,6 +398,16 @@
     "time": null,
     "description": "A traditional Christmas lunch at Caligola with set courses such as tortellini in brodo, abbacchio al tegame and panettone with mascarpone cream, priced at €60 per person, drinks excluded.",
     "source": "https://www.instagram.com/p/DgXP7ptgaUm/"
+  },
+  {
+    "id": "ig_DgaHJ1cosya_2026-12-25",
+    "venueId": "24",
+    "venueName": "Pastificio San Lorenzo",
+    "title": "Christmas Lunch",
+    "date": "2026-12-25",
+    "time": null,
+    "description": "Pastificio San Lorenzo is open for Christmas Day lunch with its regular menu plus special off-menu dishes, including baccalà fillet, bollito meatballs alla picchiapò, ricotta and pork ragù cannelloni, and pork loin stuffed with prunes and guanciale.",
+    "source": "https://www.instagram.com/p/DgaHJ1cosya/"
   },
   {
     "id": "ig_DgX5IX1mRDA_2026-12-31",
@@ -358,6 +438,16 @@
     "time": null,
     "description": "A New Year's Eve dinner at Den Vandrette in Copenhagen with oysters, lobster, fine wines and fireworks by the canal, priced at 795 DKK.",
     "source": "https://www.instagram.com/p/DgVEeeljes_/"
+  },
+  {
+    "id": "ig_DgayhhRjGG1_2026-12-31",
+    "venueId": "54",
+    "venueName": "Caligola",
+    "title": "New Year's Eve Dinner at Caligola",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A New Year's Eve dinner at Caligola Osteria Sincera with a set menu ending in a midnight toast with lentils and cotechino, priced at €80 per person, drinks not included.",
+    "source": "https://www.instagram.com/p/DgayhhRjGG1/"
   },
   {
     "id": "ig_DgX2QYqiTjR_2026-12-31",
