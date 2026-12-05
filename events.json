@@ -1,85 +1,5 @@
 [
   {
-    "id": "ig_DgfO49Xp63__2026-12-04",
-    "venueId": "53",
-    "venueName": "Bibo",
-    "title": "Bibo's 2nd Birthday: Dinner & Live Music",
-    "date": "2026-12-04",
-    "time": null,
-    "description": "Bibo celebrates its second anniversary with a dinner and live music, followed by a midnight toast open to everyone.",
-    "source": "https://www.instagram.com/p/DgfO49Xp63_/"
-  },
-  {
-    "id": "ig_DgfS8P4IYwM_2026-12-04",
-    "venueId": "82",
-    "venueName": "Solovino",
-    "title": "Olive Oil and Wine of Maremma with Eugenio della Disfida",
-    "date": "2026-12-04",
-    "time": null,
-    "description": "A tasting evening pairing olive oils and wines from Maremma, hosted by Eugenio della Disfida.",
-    "source": "https://www.instagram.com/p/DgfS8P4IYwM/"
-  },
-  {
-    "id": "ig_DgcuXyZAEp8_2026-12-04",
-    "venueId": "311",
-    "venueName": "Sonny",
-    "title": "Traditional Æbleskiver & Gløgg Afternoon",
-    "date": "2026-12-04",
-    "time": "14:00",
-    "description": "Sonny at Østerbrogade 56 serves traditional æbleskiver on Friday afternoon, with both red and white gløgg on the menu.",
-    "source": "https://www.instagram.com/p/DgcuXyZAEp8/"
-  },
-  {
-    "id": "ig_DgaGGAqo1QW_2026-12-04",
-    "venueId": "73",
-    "venueName": "Mangiadischi Vineria",
-    "title": "Pre-Vinàmico with Giulia Gonella and Cooperativa Jazzìle",
-    "date": "2026-12-04",
-    "time": "18:30",
-    "description": "An evening at Mangiadischi Vineria to meet winemakers Giulia Gonella and Cooperativa Jazzìle, taste their wines, and enjoy special prices on glasses.",
-    "source": "https://www.instagram.com/p/DgaGGAqo1QW/"
-  },
-  {
-    "id": "ig_DgfnJXijU6v_2026-12-04",
-    "venueId": "392",
-    "venueName": "Duc des Lombards",
-    "title": "Jane Monheit & Max Haymer: Piano-Voice Duo, with Jam du Duc",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "description": "Jazz singer Jane Monheit and pianist Max Haymer perform an intimate piano-voice duo at the club on December 4 and 5 (19:00 and 21:00), followed by Jam du Duc sessions from 23:30 to 4:00 on both nights.",
-    "source": "https://www.instagram.com/p/DgfnJXijU6v/"
-  },
-  {
-    "id": "ig_DgYOM_OAl_B_2026-12-04",
-    "venueId": "69",
-    "venueName": "Al Sospiro",
-    "title": "PRE-VINÀMICO",
-    "date": "2026-12-04",
-    "time": "19:30",
-    "description": "A pre-event evening at Al Sospiro where natural winemakers from agricola.pizzillo and mariaernestaberucci.wines pour their wines and chat with guests, ahead of the VI edizione of vinamico_roma.",
-    "source": "https://www.instagram.com/p/DgYOM_OAl_B/"
-  },
-  {
-    "id": "ig_DgXinMmuhAm_2026-12-04",
-    "venueId": "196",
-    "venueName": "Monkey Mash",
-    "title": "Guest Shift with Greta Skamaročiūtė",
-    "date": "2026-12-04",
-    "time": "22:00",
-    "description": "Greta Skamaročiūtė, winner of Graham's Blend Series 2026, takes over the bar at Monkey Mash for a Friday night of great drinks and good energy.",
-    "source": "https://www.instagram.com/p/DgXinMmuhAm/"
-  },
-  {
-    "id": "ig_DgXiFuqgHmG_2026-12-04",
-    "venueId": "254",
-    "venueName": "Zé dos Bois",
-    "title": "Hammok + Roy Batty Live",
-    "date": "2026-12-04",
-    "time": "22:00",
-    "description": "Oslo trio Hammok and Pinhal Novo quartet Roy Batty play a live concert, with Roy Batty presenting their new EP Arrábida Glow.",
-    "source": "https://www.instagram.com/p/DgXiFuqgHmG/"
-  },
-  {
     "id": "ig_DgS9BypoBIB_2026-12-05",
     "venueId": "166",
     "venueName": "DOT",
@@ -290,14 +210,14 @@
     "source": "https://www.instagram.com/p/DgdFhA5Km7h/"
   },
   {
-    "id": "ig_DgFyTujxMIY_2026-12-08",
+    "id": "ig_DgiOu3jkSRm_2026-12-08",
     "venueId": "97",
     "venueName": "Gastromario",
     "title": "Brunch della Madonna",
     "date": "2026-12-08",
     "time": "11:30",
-    "description": "A special walk-in brunch (no reservations needed) from 11:30 to 15:00, with small plates, wine, spritz, and the bakery's breads and cakes.",
-    "source": "https://www.instagram.com/p/DgFyTujxMIY/"
+    "description": "A special Madonna-themed brunch at Gastromario from 11:30 to 15:00, kicking off the most indulgent time of the year.",
+    "source": "https://www.instagram.com/p/DgiOu3jkSRm/"
   },
   {
     "id": "ig_DgcOaDMDatw_2026-12-08",
@@ -530,6 +450,16 @@
     "source": "https://www.instagram.com/p/DgfkhDrDSkY/"
   },
   {
+    "id": "ig_DgiYlGEiNQI_2026-12-31",
+    "venueId": "24",
+    "venueName": "Pastificio San Lorenzo",
+    "title": "New Year's Eve Dinner + Party with fabris_uncle DJ set",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A New Year's Eve dinner followed by a party with a DJ set by fabris_uncle at Pastificio San Lorenzo, with a vegetarian menu available on request and bookings only online.",
+    "source": "https://www.instagram.com/p/DgiYlGEiNQI/"
+  },
+  {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
     "venueId": "393",
     "venueName": "Le Baiser Salé",
@@ -560,6 +490,16 @@
     "source": "https://www.instagram.com/p/Dgc2FjJgHnA/"
   },
   {
+    "id": "ig_Dghpj9HCH1g_2026-12-31",
+    "venueId": "144",
+    "venueName": "Bauhaus",
+    "title": "NYE27: New Year's Eve Dinner & Party",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "description": "A New Year's Eve dinner at Bauhaus followed by a free-entry party with Giorgio Gigli and / B Soundsystem, with an Audiotec* selection, to welcome 2027.",
+    "source": "https://www.instagram.com/p/Dghpj9HCH1g/"
+  },
+  {
     "id": "ig_DgX2QYqiTjR_2026-12-31",
     "venueId": "380",
     "venueName": "Little Red Door",
@@ -568,6 +508,16 @@
     "time": "22:00",
     "description": "A New Year's Eve celebration with a tasting journey through AGRI/CULTURE II, including a champagne toast at midnight, bookable via the link in bio.",
     "source": "https://www.instagram.com/p/DgX2QYqiTjR/"
+  },
+  {
+    "id": "ig_Dghl59DqwIV_2027-01-19",
+    "venueId": "82",
+    "venueName": "Solovino",
+    "title": "Corso Corsaro: Natural Wine Tasting and History",
+    "date": "2027-01-19",
+    "time": "20:00",
+    "description": "A five-session natural wine course at Solovino, held every Tuesday from January 19 to February 16, 2027, with tastings, producer stories, special guests, and a 250 € fee.",
+    "source": "https://www.instagram.com/p/Dghl59DqwIV/"
   },
   {
     "id": "ig_Dgb3HZoBNoF_2027-02-01",
