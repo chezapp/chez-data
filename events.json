@@ -1,55 +1,5 @@
 [
   {
-    "id": "ig_DgXUJKRA9cK_2026-12-06",
-    "venueId": "94",
-    "venueName": "Ruma",
-    "title": "OK. x RUMA & Special Guest Skilpad: X-Mas Pop-Up",
-    "date": "2026-12-06",
-    "time": "11:00",
-    "description": "A Sunday X-Mas pop-up with ceramics and knitwear from OK. Concept Store and jewelry by Skilpad, plus a special menu, wine and ice cream.",
-    "source": "https://www.instagram.com/p/DgXUJKRA9cK/"
-  },
-  {
-    "id": "ig_Df9hkbnDMdn_2026-12-06",
-    "venueId": "5",
-    "venueName": "33 Giri",
-    "title": "Panettone Tasting Day with Lievitati Lenti & 33Giri",
-    "date": "2026-12-06",
-    "time": "12:00",
-    "description": "A relaxed Sunday at 33Giri with three artisanal panettoni to taste, a savory surprise, records by Carlo Scordo, and panettoni available to take home.",
-    "source": "https://www.instagram.com/p/Df9hkbnDMdn/"
-  },
-  {
-    "id": "ig_DgLEgtNEZeP_2026-12-06",
-    "venueId": "172",
-    "venueName": "Muro",
-    "title": "MURO's 2nd Birthday Party with DJ Set by Amichetti",
-    "date": "2026-12-06",
-    "time": "13:00",
-    "description": "MURO celebrates its second birthday with a lunch with Cou Cou, Kadeh and Fiammetta, followed by a DJ set by Amichetti at Via Francesco Cigna 114/E, Turin.",
-    "source": "https://www.instagram.com/p/DgLEgtNEZeP/"
-  },
-  {
-    "id": "ig_Dgj5519BiFK_2026-12-06",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "LEMBO (extended set) at Vinificio",
-    "date": "2026-12-06",
-    "time": "18:00",
-    "description": "LEMBO plays an extended vinyl DJ set at Vinificio in Piazza dell'Emporio 1, with pizzette al tegamino served during the evening.",
-    "source": "https://www.instagram.com/p/Dgj5519BiFK/"
-  },
-  {
-    "id": "ig_DgVehtFB4Jl_2026-12-06",
-    "venueId": "193",
-    "venueName": "Pensão Amor",
-    "title": "Swing Na Mouche - AFFAIRS",
-    "date": "2026-12-06",
-    "time": "21:30",
-    "description": "Swing Na Mouche, a lovely swing jazz quartet, plays a concert at Pensão Amor as part of the AFFAIRS lineup, followed by a DJ set from Freaky Dick at 22:30.",
-    "source": "https://www.instagram.com/p/DgVehtFB4Jl/"
-  },
-  {
     "id": "ig_Dgkn7HYKtum_2026-12-07",
     "venueId": "144",
     "venueName": "Bauhaus",
@@ -190,6 +140,16 @@
     "source": "https://www.instagram.com/p/DgfxBDekddo/"
   },
   {
+    "id": "ig_DgmsrsHRwi__2026-12-09",
+    "venueId": "94",
+    "venueName": "Ruma",
+    "title": "Words Typed on the Spot",
+    "date": "2026-12-09",
+    "time": "18:00",
+    "description": "Federica of marea.poesia writes poems on request at a table with her red Valentine typewriter, paired with an aperitivo by chef-in-residence pestodiquesto_.",
+    "source": "https://www.instagram.com/reel/DgmsrsHRwi_/"
+  },
+  {
     "id": "ig_DgitWq8k2ZM_2026-12-09",
     "venueId": "250",
     "venueName": "Cotovia",
@@ -298,6 +258,16 @@
     "time": "17:00",
     "description": "An open-microphone afternoon at La Berta where Tor Pignattara residents can share their ideas on neighborhood problems, recorded for a local podcast.",
     "source": "https://www.instagram.com/p/DgkjL_Tt1e6/"
+  },
+  {
+    "id": "ig_DgnVxH9AaVW_2026-12-12",
+    "venueId": "145",
+    "venueName": "Spigolo",
+    "title": "SpigolArt Christmas Edition",
+    "date": "2026-12-12",
+    "time": "19:00",
+    "description": "An open-mic music night for songwriters, singers and listeners, with original music, an open stage and a Christmas tombola, in collaboration with studiolago.ilcentrodellavoce (the poster says 19/12, while the caption says 12/12).",
+    "source": "https://www.instagram.com/p/DgnVxH9AaVW/"
   },
   {
     "id": "ig_Dgkxnb4s0pi_2026-12-13",
