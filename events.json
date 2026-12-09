@@ -1,75 +1,5 @@
 [
   {
-    "id": "ig_DgYGFtYERRz_2026-12-08",
-    "venueId": "387",
-    "venueName": "Cravan",
-    "title": "In Good Company: ODO NYC x CRAVAN Cocktail Pairing Dinner",
-    "date": "2026-12-08",
-    "time": null,
-    "description": "A one-night dinner where the team from two-Michelin-starred ODO New York presents a menu by Kazuki Miyata, paired with cocktails by Franck Audoux.",
-    "source": "https://www.instagram.com/p/DgYGFtYERRz/"
-  },
-  {
-    "id": "ig_DgdFhA5Km7h_2026-12-08",
-    "venueId": "30",
-    "venueName": "Cafè Merenda",
-    "title": "Colazione della Madonna",
-    "date": "2026-12-08",
-    "time": "08:30",
-    "description": "A one-day full English breakfast special with fried eggs, roasted tomatoes and mushrooms, sausages, crispy bacon, beans and toast, served from 8:30 to 15:30.",
-    "source": "https://www.instagram.com/p/DgdFhA5Km7h/"
-  },
-  {
-    "id": "ig_DgiOu3jkSRm_2026-12-08",
-    "venueId": "97",
-    "venueName": "Gastromario",
-    "title": "Brunch della Madonna",
-    "date": "2026-12-08",
-    "time": "11:30",
-    "description": "A special Madonna-themed brunch at Gastromario from 11:30 to 15:00, kicking off the most indulgent time of the year.",
-    "source": "https://www.instagram.com/p/DgiOu3jkSRm/"
-  },
-  {
-    "id": "ig_DgcOaDMDatw_2026-12-08",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "Un Brunch della Madonna",
-    "date": "2026-12-08",
-    "time": "12:30",
-    "description": "A brunch at Vinificio (Piazza dell'Emporio 1) with guest chefs from Gabrini, Menabò and Vinificio, for the Immacolata holiday; bookings are available via the link in bio.",
-    "source": "https://www.instagram.com/p/DgcOaDMDatw/"
-  },
-  {
-    "id": "ig_DgpXwu4iLw1_2026-12-08",
-    "venueId": "280",
-    "venueName": "Nebbiolo",
-    "title": "Piemonte Tuesday Special",
-    "date": "2026-12-08",
-    "time": "16:00",
-    "description": "A special offer on Piedmont wines, drunk in house at To Go prices plus 200 from 16:00 to 23:00.",
-    "source": "https://www.instagram.com/p/DgpXwu4iLw1/"
-  },
-  {
-    "id": "ig_DgamwQSD4-0_2026-12-08",
-    "venueId": "287",
-    "venueName": "Lidkoeb",
-    "title": "Community Pub Quiz at Lidkoeb",
-    "date": "2026-12-08",
-    "time": "19:00",
-    "description": "Copenhagen's favorite pub quiz returns to Lidkoeb in Vesterbro, with teams of up to six competing in trivia, music, and puzzles for prizes, free entry, and booking via the link in bio.",
-    "source": "https://www.instagram.com/p/DgamwQSD4-0/"
-  },
-  {
-    "id": "ig_DgpmGtVDJ8B_2026-12-08",
-    "venueId": "386",
-    "venueName": "Bisou",
-    "title": "Jingle Bottles Launch Night at Bisou Marais",
-    "date": "2026-12-08",
-    "time": "19:00",
-    "description": "A Christmas-themed evening at Bisou Marais to launch the bottled Jingle Bottles cocktails, with tastings of the four recipes and two complimentary oysters with each drink purchased.",
-    "source": "https://www.instagram.com/p/DgpmGtVDJ8B/"
-  },
-  {
     "id": "ig_DgfxBDekddo_2026-12-09",
     "venueId": "387",
     "venueName": "Cravan",
@@ -178,6 +108,16 @@
     "time": "18:00",
     "description": "An intimate omakase pop-up at the Black Sheep bar counter, pairing traditional sushi and sake from Toro Toro with wines from Tubarão, in three seatings at 18:00, 19:30 and 21:00 (limited to 4 seats each, reservation only).",
     "source": "https://www.instagram.com/p/DgpLvwAgDSG/"
+  },
+  {
+    "id": "ig_Dgslr7cDQUx_2026-12-10",
+    "venueId": "52",
+    "venueName": "Run by Nuns",
+    "title": "Tarot & Wine with Readings by Luna",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "description": "An evening at Run by Nuns with a tarot reading from Luna paired with a glass of wine, plus Luna's own tarot deck and holiday gifts available at the bar.",
+    "source": "https://www.instagram.com/p/Dgslr7cDQUx/"
   },
   {
     "id": "ig_DgZ2UASEdo8_2026-12-10",
@@ -370,6 +310,16 @@
     "source": "https://www.instagram.com/p/Dgfg7NtHEIe/"
   },
   {
+    "id": "ig_DgsK5pODBUj_2026-12-13",
+    "venueId": "4",
+    "venueName": "Cecafumo",
+    "title": "L'Angolo dei Regali",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "description": "A Christmas gift market at Cecafumo Vineria featuring small local artisans, vintage clothing, honey, plants, and wine, running on Sundays 13 and 20 December from 17:00 to 23:00.",
+    "source": "https://www.instagram.com/p/DgsK5pODBUj/"
+  },
+  {
     "id": "ig_DgpSXX5kTcO_2026-12-13",
     "venueId": "30",
     "venueName": "Cafè Merenda",
@@ -388,6 +338,16 @@
     "time": "20:30",
     "description": "A four-hands dinner at Santini in Rome, where chefs from Nonna Pia and Santini cook a menu built around familiar family recipes and the importance of grandmothers in both kitchens.",
     "source": "https://www.instagram.com/p/DgXYgyqFPAo/"
+  },
+  {
+    "id": "ig_DgsWW17qxDu_2026-12-15",
+    "venueId": "60",
+    "venueName": "Scambio",
+    "title": "Calici & Panini",
+    "date": "2026-12-15",
+    "time": "19:00",
+    "description": "A themed evening at Scambio in Rome on December 15, with all drinks priced at 7 € and sandwiches such as pastrami pizza, Philly cheese steak, and grilled cheese, no reservation needed.",
+    "source": "https://www.instagram.com/p/DgsWW17qxDu/"
   },
   {
     "id": "ig_DgqMOYdj_xV_2026-12-16",
@@ -570,16 +530,6 @@
     "source": "https://www.instagram.com/p/DgiYlGEiNQI/"
   },
   {
-    "id": "ig_DgpDUffIAEM_2026-12-31",
-    "venueId": "32",
-    "venueName": "Mamma Orso",
-    "title": "New Year's Eve dinner (Cenone di San Silvestro)",
-    "date": "2026-12-31",
-    "time": null,
-    "description": "Mamma Orso hosts a special New Year's Eve dinner, with the menu to be revealed soon, for guests who want to toast the new year together.",
-    "source": "https://www.instagram.com/p/DgpDUffIAEM/"
-  },
-  {
     "id": "ig_DgpUjdMI5Af_2026-12-31",
     "venueId": "121",
     "venueName": "SaltoBar",
@@ -618,6 +568,16 @@
     "time": "18:00",
     "description": "A special New Year's Eve evening at CopperBay with champagne cocktails, Homer Lobster rolls, and three exclusive tiramisu variations, open from 6pm to 2am by reservation.",
     "source": "https://www.instagram.com/p/DgckYHFCDI9/"
+  },
+  {
+    "id": "ig_DgsrvFoiL3v_2026-12-31",
+    "venueId": "32",
+    "venueName": "Mamma Orso",
+    "title": "Cenone di San Silvestro (New Year's Eve Dinner)",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "description": "A special New Year's Eve dinner at Ristorante Mamma Orso with a themed menu, priced at €90 per person (drinks excluded), with an optional wine pairing.",
+    "source": "https://www.instagram.com/p/DgsrvFoiL3v/"
   },
   {
     "id": "ig_Dgc2FjJgHnA_2026-12-31",
