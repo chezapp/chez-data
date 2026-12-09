@@ -270,6 +270,16 @@
     "source": "https://www.instagram.com/p/DgpJF16Oask/"
   },
   {
+    "id": "ig_Dgp7ZpyRinE_2026-12-13",
+    "venueId": "393",
+    "venueName": "Le Baiser Salé",
+    "title": "Sunday jam session",
+    "date": "2026-12-13",
+    "time": null,
+    "description": "A Sunday jam session at Le Baiser Salé, hosted by el_salvatorios.",
+    "source": "https://www.instagram.com/reel/Dgp7ZpyRinE/"
+  },
+  {
     "id": "ig_Dgkxnb4s0pi_2026-12-13",
     "venueId": "377",
     "venueName": "Café du Coin",
@@ -540,6 +550,16 @@
     "source": "https://www.instagram.com/p/DgpUjdMI5Af/"
   },
   {
+    "id": "ig_Dgr6kWnIU9F_2026-12-31",
+    "venueId": "396",
+    "venueName": "Le Comptoir Général",
+    "title": "Fiesta: New Year's Eve Gourmet Dinner & Party",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A New Year's Eve gourmet dinner followed by a Cuban live band and a Latin dancing party.",
+    "source": "https://www.instagram.com/p/Dgr6kWnIU9F/"
+  },
+  {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
     "venueId": "393",
     "venueName": "Le Baiser Salé",
@@ -568,6 +588,26 @@
     "time": "18:00",
     "description": "A special New Year's Eve evening at CopperBay with champagne cocktails, Homer Lobster rolls, and three exclusive tiramisu variations, open from 6pm to 2am by reservation.",
     "source": "https://www.instagram.com/p/DgckYHFCDI9/"
+  },
+  {
+    "id": "ig_DgrqvcwjSD__2026-12-31",
+    "venueId": "116",
+    "venueName": "Gramme",
+    "title": "La St Sylvestre chez Gramme",
+    "date": "2026-12-31",
+    "time": "19:15",
+    "description": "A New Year's Eve festive menu at Gramme for 95€ per person, served from 19:15 to welcome the new year.",
+    "source": "https://www.instagram.com/p/DgrqvcwjSD_/"
+  },
+  {
+    "id": "ig_DgsLOlPIkx5_2026-12-31",
+    "venueId": "371",
+    "venueName": "Le Dauphin",
+    "title": "New Year's Eve 8-Course Tasting Menu",
+    "date": "2026-12-31",
+    "time": "19:30",
+    "description": "A New Year's Eve tasting menu of eight courses at Le Dauphin, priced at 95 € per person, running from 19:30 to 2:00, with reservations open for couples or groups.",
+    "source": "https://www.instagram.com/p/DgsLOlPIkx5/"
   },
   {
     "id": "ig_DgsrvFoiL3v_2026-12-31",
@@ -728,5 +768,15 @@
     "time": "20:00",
     "description": "Danish tenor saxophonist Jan Harbeck and his quartet play warm, acoustic jazz at Jazzhus Montmartre on June 11 and 12, 2027, with no microphones.",
     "source": "https://www.instagram.com/reel/DgXWcIbOntm/"
+  },
+  {
+    "id": "ig_DgpkLUVDWHP_2027-11-09",
+    "venueId": "393",
+    "venueName": "Le Baiser Salé",
+    "title": "Weekly programme at Le Baiser Salé",
+    "date": "2027-11-09",
+    "time": null,
+    "description": "The club's weekly lineup of performances, running from 9 to 15 November.",
+    "source": "https://www.instagram.com/p/DgpkLUVDWHP/"
   }
 ]
