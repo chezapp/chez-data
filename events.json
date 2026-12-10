@@ -1,95 +1,5 @@
 [
   {
-    "id": "ig_DgfxBDekddo_2026-12-09",
-    "venueId": "387",
-    "venueName": "Cravan",
-    "title": "Mélange des Genres",
-    "date": "2026-12-09",
-    "time": null,
-    "description": "A poster announces the 'Mélange des Genres' event on 9 December 2026, alongside a caption about the Zones Troubles talk series with artist Ludovic Sauvage.",
-    "source": "https://www.instagram.com/p/DgfxBDekddo/"
-  },
-  {
-    "id": "ig_DgppVZ8jShz_2026-12-09",
-    "venueId": "1",
-    "venueName": "Vetro",
-    "title": "terra_cultiva tasting and lolagboon print exhibition",
-    "date": "2026-12-09",
-    "time": null,
-    "description": "terra_cultiva presents its products with a tasting, with special dishes on the menu and an exhibition of prints made for them by lolagboon; reservations are required.",
-    "source": "https://www.instagram.com/p/DgppVZ8jShz/"
-  },
-  {
-    "id": "ig_Dgr0Q62KBLv_2026-12-09",
-    "venueId": "298",
-    "venueName": "Mikkeller Bar",
-    "title": "Hops & Yarn Knit and Craft Club",
-    "date": "2026-12-09",
-    "time": "16:00",
-    "description": "A weekly drop-in knit and craft club at Mikkeller Bar Viktoriagade, open to all levels, where you can bring your own project and get 10% off beer, cider, and snacks for crafters.",
-    "source": "https://www.instagram.com/p/Dgr0Q62KBLv/"
-  },
-  {
-    "id": "ig_DgmsrsHRwi__2026-12-09",
-    "venueId": "94",
-    "venueName": "Ruma",
-    "title": "Words Typed on the Spot",
-    "date": "2026-12-09",
-    "time": "18:00",
-    "description": "Federica of marea.poesia writes poems on request at a table with her red Valentine typewriter, paired with an aperitivo by chef-in-residence pestodiquesto_.",
-    "source": "https://www.instagram.com/reel/DgmsrsHRwi_/"
-  },
-  {
-    "id": "ig_DgqG3UGxn_T_2026-12-09",
-    "venueId": "156",
-    "venueName": "Les Oeillets",
-    "title": "Last Pop-Up with Paul Alexis Veyret Logerias",
-    "date": "2026-12-09",
-    "time": "18:00",
-    "description": "Paul Alexis Veyret Logerias's farewell pop-up dinner at Les Oeillets before he leaves for a year of cooking in Taipei, with service from 18:00.",
-    "source": "https://www.instagram.com/p/DgqG3UGxn_T/"
-  },
-  {
-    "id": "ig_DgpRYsWPSO4_2026-12-09",
-    "venueId": "300",
-    "venueName": "La Fontaine",
-    "title": "Iris Bergcrantz Trio",
-    "date": "2026-12-09",
-    "time": "20:30",
-    "description": "Vocalist Iris Bergcrantz performs with pianist Magnus Hjorth and bassist Anders Fjeldsted, with entrance at 100 DKK and doors at 19:00.",
-    "source": "https://www.instagram.com/p/DgpRYsWPSO4/"
-  },
-  {
-    "id": "ig_DgitWq8k2ZM_2026-12-09",
-    "venueId": "250",
-    "venueName": "Cotovia",
-    "title": "Live Jazz Night",
-    "date": "2026-12-09",
-    "time": "21:00",
-    "description": "Live jazz every Wednesday at 9 PM at Cotovia, Praça das Flores 46, with the next session on December 9.",
-    "source": "https://www.instagram.com/p/DgitWq8k2ZM/"
-  },
-  {
-    "id": "ig_DgpvL6UMMck_2026-12-09",
-    "venueId": "301",
-    "venueName": "Mojo Blues Bar",
-    "title": "Burman and Boding at Mojo",
-    "date": "2026-12-09",
-    "time": "21:00",
-    "description": "Burman and Boding perform at Mojo Blues Bar on Wednesday at 9 PM, with free entry.",
-    "source": "https://www.instagram.com/p/DgpvL6UMMck/"
-  },
-  {
-    "id": "ig_Dgf1I0shcbR_2026-12-09",
-    "venueId": "193",
-    "venueName": "Pensão Amor",
-    "title": "Vavavoom Cabaret Burlesque: 15 Years of Voix de Ville",
-    "date": "2026-12-09",
-    "time": "21:30",
-    "description": "A cabaret burlesque night celebrating 15 years of Voix de Ville, with performances by Vanity, Redfire, Klaus Aether, Veronique Divine and Kina Karvel, free entry.",
-    "source": "https://www.instagram.com/p/Dgf1I0shcbR/"
-  },
-  {
     "id": "ig_DgpmeL1OnX4_2026-12-10",
     "venueId": "294",
     "venueName": "Fermentoren",
@@ -170,14 +80,14 @@
     "source": "https://www.instagram.com/p/Dgpk1mBtgLp/"
   },
   {
-    "id": "ig_Dgkw_elDX4q_2026-12-11",
+    "id": "ig_DgvXunEjf-a_2026-12-11",
     "venueId": "51",
     "venueName": "Faro",
-    "title": "Metafisica del Pane: talk with Davide Longoni",
+    "title": "La Metafisica del Pane with Davide Longoni",
     "date": "2026-12-11",
-    "time": "18:00",
-    "description": "A talk by master baker Davide Longoni, from microbes to the stars, exploring bread through agriculture, anthropology, fermentation and philosophy, followed by a free aperitivo with panettone, bread and olive oil at Faro in Rome.",
-    "source": "https://www.instagram.com/p/Dgkw_elDX4q/"
+    "time": null,
+    "description": "An event at Faro with baker Davide Longoni, titled \"La Metafisica del Pane\".",
+    "source": "https://www.instagram.com/p/DgvXunEjf-a/"
   },
   {
     "id": "ig_Dgj1RGsCPP__2026-12-11",
@@ -208,6 +118,16 @@
     "time": "19:00",
     "description": "Bibo launches its new merchandise with live screen printing by studiokarmafactory, followed by dinner and a DJ set by afterhours_roma from 19:00.",
     "source": "https://www.instagram.com/p/Dgp5EB2CPye/"
+  },
+  {
+    "id": "ig_DgvIZQqtAlj_2026-12-11",
+    "venueId": "43",
+    "venueName": "Bar Sogno",
+    "title": "Gemello DJ Set",
+    "date": "2026-12-11",
+    "time": "19:00",
+    "description": "Gemello plays a DJ set at Bar Sogno in Piazza Galeria 14, Rome, starting at 7 PM on Friday.",
+    "source": "https://www.instagram.com/p/DgvIZQqtAlj/"
   },
   {
     "id": "ig_Dghl0L4AAev_2026-12-11",
@@ -350,6 +270,16 @@
     "source": "https://www.instagram.com/p/DgsK5pODBUj/"
   },
   {
+    "id": "ig_Dgu_2gJop-0_2026-12-13",
+    "venueId": "6",
+    "venueName": "Punto Fermo",
+    "title": "Sunday Morning Club: Merry Christmas! Chapter 1",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "description": "A winter edition of Sunday Morning Club at Punto Fermo, with DJ set by Sofiget & Bryan, running from 17:00 to 22:00.",
+    "source": "https://www.instagram.com/p/Dgu_2gJop-0/"
+  },
+  {
     "id": "ig_DgpSXX5kTcO_2026-12-13",
     "venueId": "30",
     "venueName": "Cafè Merenda",
@@ -370,6 +300,16 @@
     "source": "https://www.instagram.com/p/DgXYgyqFPAo/"
   },
   {
+    "id": "ig_DgutauEDXdB_2026-12-14",
+    "venueId": "106",
+    "venueName": "Vigneto",
+    "title": "Degustazioni dal Basso: Paolo Vodopivec",
+    "date": "2026-12-14",
+    "time": "20:30",
+    "description": "A tasting with winemaker Paolo Vodopivec of the Vodopivec estate in Sgonico, who shares his personal story and pours his wines and the wines that shaped his path, for 90 euros with limited seats and required booking.",
+    "source": "https://www.instagram.com/p/DgutauEDXdB/"
+  },
+  {
     "id": "ig_DgsWW17qxDu_2026-12-15",
     "venueId": "60",
     "venueName": "Scambio",
@@ -380,6 +320,16 @@
     "source": "https://www.instagram.com/p/DgsWW17qxDu/"
   },
   {
+    "id": "ig_DguhrliNzhI_2026-12-15",
+    "venueId": "9",
+    "venueName": "La Berta",
+    "title": "Azienda Agricola Macciocca Wine Tasting",
+    "date": "2026-12-15",
+    "time": "19:00",
+    "description": "Winemaker Mario Macciocca presents his wines and olive oil, paired with a dedicated menu from La Berta's kitchen, for a €25 tasting with limited seats and mandatory booking.",
+    "source": "https://www.instagram.com/p/DguhrliNzhI/"
+  },
+  {
     "id": "ig_DgqMOYdj_xV_2026-12-16",
     "venueId": "287",
     "venueName": "Lidkoeb",
@@ -388,6 +338,16 @@
     "time": "19:00",
     "description": "Live Irish music returns to Lidkoeb with Guinness and good tunes, from 19:00 to 22:00; booking through the link in bio is recommended.",
     "source": "https://www.instagram.com/p/DgqMOYdj_xV/"
+  },
+  {
+    "id": "ig_Dguxaf1jbaF_2026-12-16",
+    "venueId": "107",
+    "venueName": "Slice & Fries",
+    "title": "A Full Pie of Guests, Ep. 2 with Farorome",
+    "date": "2026-12-16",
+    "time": "19:00",
+    "description": "The second guest night of the 'A Full Pie of Guests' series at Slice & Fries, featuring Farorome, with reservations via DM and the menu included in the post.",
+    "source": "https://www.instagram.com/p/Dguxaf1jbaF/"
   },
   {
     "id": "ig_Dge5N-Olr-E_2026-12-17",
@@ -530,14 +490,14 @@
     "source": "https://www.instagram.com/p/DgayhhRjGG1/"
   },
   {
-    "id": "ig_Dgp7XK0Gmai_2026-12-31",
+    "id": "ig_DgvGoDkDW25_2026-12-31",
     "venueId": "59",
     "venueName": "Semi di Vino",
     "title": "Capodanno Divino",
     "date": "2026-12-31",
     "time": null,
-    "description": "New Year's Eve celebration at Semi di Vino to end the year in style.",
-    "source": "https://www.instagram.com/p/Dgp7XK0Gmai/"
+    "description": "A New Year's Eve dinner at Semi di Vino with natural wines, divine dishes, and good company, with the menu revealed in the post and bookings via DM.",
+    "source": "https://www.instagram.com/p/DgvGoDkDW25/"
   },
   {
     "id": "ig_Dgc05w9iDLC_2026-12-31",
@@ -608,6 +568,16 @@
     "time": null,
     "description": "A surprise multi-course menu for New Year's Eve dinner, with a glass of bubbles to start, priced at 75€ per person.",
     "source": "https://www.instagram.com/p/DgsEWiIIgBF/"
+  },
+  {
+    "id": "ig_DgvIR4aCEQ6_2026-12-31",
+    "venueId": "142",
+    "venueName": "L'Oratorio",
+    "title": "Capodanno all'italiana at L'Oratorio",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "L'Oratorio's first New Year's Eve celebration, a Capodanno all'italiana party in Trastevere; bookings are made by DM or WhatsApp.",
+    "source": "https://www.instagram.com/p/DgvIR4aCEQ6/"
   },
   {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
