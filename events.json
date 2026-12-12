@@ -1,85 +1,5 @@
 [
   {
-    "id": "ig_DgvXunEjf-a_2026-12-11",
-    "venueId": "51",
-    "venueName": "Faro",
-    "title": "La Metafisica del Pane with Davide Longoni",
-    "date": "2026-12-11",
-    "time": null,
-    "description": "An event at Faro with baker Davide Longoni, titled \"La Metafisica del Pane\".",
-    "source": "https://www.instagram.com/p/DgvXunEjf-a/"
-  },
-  {
-    "id": "ig_DgvBOGxiPVD_2026-12-11",
-    "venueId": "241",
-    "venueName": "Rosie's",
-    "title": "Rosie's Chef's Pop Up with Elô Barreto",
-    "date": "2026-12-11",
-    "time": "17:00",
-    "description": "Chef Elô Barreto, who cooked at tuba.club in Marseille this summer, returns to Rosie's for one night only with French winter comfort food and her famous chocolate mousse.",
-    "source": "https://www.instagram.com/p/DgvBOGxiPVD/"
-  },
-  {
-    "id": "ig_Dgj1RGsCPP__2026-12-11",
-    "venueId": "82",
-    "venueName": "Solovino",
-    "title": "Apritutto Tutto Jura",
-    "date": "2026-12-11",
-    "time": "18:00",
-    "description": "A Christmas-season wine night at Solovino dedicated entirely to Jura wines, with a pouring table featuring producers like Ganevat and Labet, token-based tastings, and a DJ set by Nuit and Giorgia.",
-    "source": "https://www.instagram.com/p/Dgj1RGsCPP_/"
-  },
-  {
-    "id": "ig_DgpVq0PIbAs_2026-12-11",
-    "venueId": "6",
-    "venueName": "Punto Fermo",
-    "title": "Fuori Cantina [5th stop] with La Contralta",
-    "date": "2026-12-11",
-    "time": "18:00",
-    "description": "The fifth Fuori Cantina stop at Punto Fermo with La Contralta, mixing wine and vinyl with a DJ set by Mox from 6 pm.",
-    "source": "https://www.instagram.com/p/DgpVq0PIbAs/"
-  },
-  {
-    "id": "ig_Dgp5EB2CPye_2026-12-11",
-    "venueId": "53",
-    "venueName": "Bibo",
-    "title": "Merch Launch with Live Screen Printing and afterhours_roma DJ Set",
-    "date": "2026-12-11",
-    "time": "19:00",
-    "description": "Bibo launches its new merchandise with live screen printing by studiokarmafactory, followed by dinner and a DJ set by afterhours_roma from 19:00.",
-    "source": "https://www.instagram.com/p/Dgp5EB2CPye/"
-  },
-  {
-    "id": "ig_DgvIZQqtAlj_2026-12-11",
-    "venueId": "43",
-    "venueName": "Bar Sogno",
-    "title": "Gemello DJ Set",
-    "date": "2026-12-11",
-    "time": "19:00",
-    "description": "Gemello plays a DJ set at Bar Sogno in Piazza Galeria 14, Rome, starting at 7 PM on Friday.",
-    "source": "https://www.instagram.com/p/DgvIZQqtAlj/"
-  },
-  {
-    "id": "ig_DguimPVtoll_2026-12-11",
-    "venueId": "434",
-    "venueName": "Bivio",
-    "title": "Bivio Piano Bar Vol II",
-    "date": "2026-12-11",
-    "time": "20:30",
-    "description": "A pre-Christmas piano bar evening at Bivio, Piazza Monte Grappa 1/B, starting at 8:30 PM on Friday.",
-    "source": "https://www.instagram.com/p/DguimPVtoll/"
-  },
-  {
-    "id": "ig_Dghl0L4AAev_2026-12-11",
-    "venueId": "254",
-    "venueName": "Zé dos Bois",
-    "title": "800gondomar presents 'Auto-Stress' with Rabu Mazda",
-    "date": "2026-12-11",
-    "time": "22:00",
-    "description": "The Portuguese power trio 800gondomar presents their new album 'Auto-Stress', with a live set supported by Rabu Mazda.",
-    "source": "https://www.instagram.com/p/Dghl0L4AAev/"
-  },
-  {
     "id": "ig_DgjxafuK_oU_2026-12-12",
     "venueId": "14",
     "venueName": "Forno Conti",
@@ -138,6 +58,16 @@
     "time": "19:00",
     "description": "An open-mic music night for songwriters, singers and listeners, with original music, an open stage and a Christmas tombola, in collaboration with studiolago.ilcentrodellavoce (the poster says 19/12, while the caption says 12/12).",
     "source": "https://www.instagram.com/p/DgnVxH9AaVW/"
+  },
+  {
+    "id": "ig_Dg0RHpct1tj_2026-12-12",
+    "venueId": "52",
+    "venueName": "Run by Nuns",
+    "title": "Chalet Saturdays",
+    "date": "2026-12-12",
+    "time": "19:30",
+    "description": "A themed raclette dinner by candlelight at Run by Nuns, with Swiss raclette scraped over warm potatoes, cornichons, viande des Grisons, crusty bread and Jura wines, held on Saturdays in December.",
+    "source": "https://www.instagram.com/p/Dg0RHpct1tj/"
   },
   {
     "id": "ig_DgpesOzANaT_2026-12-12",
@@ -290,6 +220,16 @@
     "source": "https://www.instagram.com/p/DgXYgyqFPAo/"
   },
   {
+    "id": "ig_DgzaRHqjZJn_2026-12-13",
+    "venueId": "96",
+    "venueName": "Nonna Pia",
+    "title": "Nonna Pia x Santini Dinner",
+    "date": "2026-12-13",
+    "time": "20:30",
+    "description": "A dinner collaboration between Nonna Pia and Santini at Via Francesco Valesio 15/23 in Rome, with reservations recommended.",
+    "source": "https://www.instagram.com/p/DgzaRHqjZJn/"
+  },
+  {
     "id": "ig_DguRj3ajfH7_2026-12-14",
     "venueId": "392",
     "venueName": "Duc des Lombards",
@@ -360,14 +300,24 @@
     "source": "https://www.instagram.com/p/DguplRBAO_V/"
   },
   {
-    "id": "ig_Dge5N-Olr-E_2026-12-17",
+    "id": "ig_Dg0BU4NBWkV_2026-12-17",
     "venueId": "33",
     "venueName": "Santini",
-    "title": "Santini Second Location Opening: Free Pizza & Fritti with DJ Set",
+    "title": "Santini Monte Mario Opening",
+    "date": "2026-12-17",
+    "time": null,
+    "description": "Opening celebration for the new Santini Monte Mario location, serving Roman pizza.",
+    "source": "https://www.instagram.com/reel/Dg0BU4NBWkV/"
+  },
+  {
+    "id": "ig_DgzgmDOiBHq_2026-12-17",
+    "venueId": "104",
+    "venueName": "Sospeso",
+    "title": "DJ set with Sandra Mason",
     "date": "2026-12-17",
     "time": "18:00",
-    "description": "Santini opens its second location at Piazza Walter Rossi 2 with free pizza and fritti and a DJ set, from 18:00 to 23:00.",
-    "source": "https://www.instagram.com/p/Dge5N-Olr-E/"
+    "description": "Sospeso hosts a DJ set by Sandra Mason, presented alongside a small release of illustrated posters from the collaboration with valeria_cun.to.",
+    "source": "https://www.instagram.com/p/DgzgmDOiBHq/"
   },
   {
     "id": "ig_DghLohQxVMw_2026-12-17",
@@ -440,6 +390,16 @@
     "source": "https://www.instagram.com/p/DgqIgzgCJX4/"
   },
   {
+    "id": "ig_DgzmddaoeSe_2026-12-24",
+    "venueId": "141",
+    "venueName": "Vanda",
+    "title": "Vanda Special: Christmas Eve Dinner",
+    "date": "2026-12-24",
+    "time": null,
+    "description": "A special Christmas Eve menu at Vanda in Trastevere, featuring frittura di paranza, spaghetti vongole e bottarga, capitone alla romana, and a chocolate sphere with raspberry and hazelnut.",
+    "source": "https://www.instagram.com/p/DgzmddaoeSe/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -458,6 +418,16 @@
     "time": null,
     "description": "Pastificio San Lorenzo is open for Christmas Day lunch with its regular menu plus special off-menu dishes, including baccalà fillet, bollito meatballs alla picchiapò, ricotta and pork ragù cannelloni, and pork loin stuffed with prunes and guanciale.",
     "source": "https://www.instagram.com/p/DgaHJ1cosya/"
+  },
+  {
+    "id": "ig_Dgz80JNhTnv_2026-12-26",
+    "venueId": "110",
+    "venueName": "Casa Matti",
+    "title": "Santo Stefano Dinner Menu",
+    "date": "2026-12-26",
+    "time": null,
+    "description": "A special St. Stephen's Day menu at Casa Matti, with potato and leek terrine, tortellini in broth, roast guinea fowl with cauliflower, and panettone, zabaione and chocolate, for €55 per person, with bookings open.",
+    "source": "https://www.instagram.com/p/Dgz80JNhTnv/"
   },
   {
     "id": "ig_Dgae496NAss_2026-12-30",
