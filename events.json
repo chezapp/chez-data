@@ -1,35 +1,5 @@
 [
   {
-    "id": "ig_DguRj3ajfH7_2026-12-14",
-    "venueId": "392",
-    "venueName": "Duc des Lombards",
-    "title": "Bill Evans Tribute Concert with Bastien Brison",
-    "date": "2026-12-14",
-    "time": null,
-    "description": "A tribute concert to pianist Bill Evans featuring Bastien Brison, held alongside the release of the film \"Everybody Digs Bill Evans\".",
-    "source": "https://www.instagram.com/p/DguRj3ajfH7/"
-  },
-  {
-    "id": "ig_Dg23S50opdV_2026-12-14",
-    "venueId": "6",
-    "venueName": "Punto Fermo",
-    "title": "Fuori Scena Ep. 01: Conversations in the window",
-    "date": "2026-12-14",
-    "time": "18:00",
-    "description": "A cinema-meets-aperitivo evening at Punto Fermo where Francesco Gheghi is in conversation with Sonia Serafini and Valentina Ariete, followed by a DJ set.",
-    "source": "https://www.instagram.com/p/Dg23S50opdV/"
-  },
-  {
-    "id": "ig_DgutauEDXdB_2026-12-14",
-    "venueId": "106",
-    "venueName": "Vigneto",
-    "title": "Degustazioni dal Basso: Paolo Vodopivec",
-    "date": "2026-12-14",
-    "time": "20:30",
-    "description": "A tasting with winemaker Paolo Vodopivec of the Vodopivec estate in Sgonico, who shares his personal story and pours his wines and the wines that shaped his path, for 90 euros with limited seats and required booking.",
-    "source": "https://www.instagram.com/p/DgutauEDXdB/"
-  },
-  {
     "id": "ig_DgsWW17qxDu_2026-12-15",
     "venueId": "60",
     "venueName": "Scambio",
@@ -48,6 +18,16 @@
     "time": "19:00",
     "description": "Winemaker Mario Macciocca presents his wines and olive oil, paired with a dedicated menu from La Berta's kitchen, for a €25 tasting with limited seats and mandatory booking.",
     "source": "https://www.instagram.com/p/DguhrliNzhI/"
+  },
+  {
+    "id": "ig_Dg7GZxSpTiB_2026-12-16",
+    "venueId": "103",
+    "venueName": "Vinificio",
+    "title": "Vinificio Frizzante",
+    "date": "2026-12-16",
+    "time": null,
+    "description": "A sparkling wine event at Vinificio as part of this week's agenda.",
+    "source": "https://www.instagram.com/p/Dg7GZxSpTiB/"
   },
   {
     "id": "ig_DgqMOYdj_xV_2026-12-16",
@@ -70,6 +50,26 @@
     "source": "https://www.instagram.com/p/Dguxaf1jbaF/"
   },
   {
+    "id": "ig_Dg8T2E9Bj1__2026-12-16",
+    "venueId": "52",
+    "venueName": "Run by Nuns",
+    "title": "Greek Night",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "description": "A pre-Christmas Greek night at Run by Nuns with pita and feta, porchetta gyro bites, loukoumades, tsipouro, mastiha cocktails, Greek wines, and music from alternative to folk.",
+    "source": "https://www.instagram.com/p/Dg8T2E9Bj1_/"
+  },
+  {
+    "id": "ig_Dg8DumECCzI_2026-12-16",
+    "venueId": "53",
+    "venueName": "Bibo",
+    "title": "Tasting Dinner with Ca' Sciamapagne Winemaker and Pan de Roma Panettoni",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "description": "A tasting dinner with the winemaker of Ca' Sciamapagne and artisan Pan de Roma panettoni, followed by a raffle for guests who dine.",
+    "source": "https://www.instagram.com/p/Dg8DumECCzI/"
+  },
+  {
     "id": "ig_DguplRBAO_V_2026-12-16",
     "venueId": "254",
     "venueName": "Zé dos Bois",
@@ -88,6 +88,16 @@
     "time": null,
     "description": "Santini opens its new Monte Mario location in Piazza Walter Rossi, with reservations available from the post date.",
     "source": "https://www.instagram.com/p/Dg2Jebkt9_Y/"
+  },
+  {
+    "id": "ig_Dg7MVu4hyXb_2026-12-17",
+    "venueId": "72",
+    "venueName": "Prato",
+    "title": "SUPERSOUND by Les Inferno",
+    "date": "2026-12-17",
+    "time": "17:00",
+    "description": "A special vinyl-only selection of Afro American music, curated by Les Inferno at Prato.",
+    "source": "https://www.instagram.com/p/Dg7MVu4hyXb/"
   },
   {
     "id": "ig_DgzgmDOiBHq_2026-12-17",
@@ -188,6 +198,26 @@
     "time": "12:00",
     "description": "A Christmas market at Spigolo, Piazza Giovanni Cagliero 4, with pop-up stalls from fallo.colcuore, bebo_lab, tomart, karukera, hulapop, cinque ceramica and ceresilvae, plus tarot readings and live pet portraits, from 12:00 to 20:00.",
     "source": "https://www.instagram.com/p/DgaviVcgUb1/"
+  },
+  {
+    "id": "ig_Dg7yZ79Rme2_2026-12-20",
+    "venueId": "9",
+    "venueName": "La Berta",
+    "title": "Tu Sei Balera: Christmas Afternoon at La Berta",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "description": "A Sunday Christmas party at La Berta in Rome with a burraco tournament, DJ set, music, food, and dancing, for people of all ages who love to celebrate together.",
+    "source": "https://www.instagram.com/p/Dg7yZ79Rme2/"
+  },
+  {
+    "id": "ig_Dg7Ih-rHCTg_2026-12-22",
+    "venueId": "144",
+    "venueName": "Bauhaus",
+    "title": "Panettone Xmas Tea",
+    "date": "2026-12-22",
+    "time": null,
+    "description": "A Christmas tea service paired with panettone at Biffi.",
+    "source": "https://www.instagram.com/p/Dg7Ih-rHCTg/"
   },
   {
     "id": "ig_DgZgGcQIq96_2026-12-23",
@@ -350,14 +380,14 @@
     "source": "https://www.instagram.com/p/DgfkhDrDSkY/"
   },
   {
-    "id": "ig_DgiYlGEiNQI_2026-12-31",
+    "id": "ig_Dg7DZTGiLwe_2026-12-31",
     "venueId": "24",
     "venueName": "Pastificio San Lorenzo",
-    "title": "New Year's Eve Dinner + Party with fabris_uncle DJ set",
+    "title": "New Year's Eve Dinner & Party",
     "date": "2026-12-31",
     "time": null,
-    "description": "A New Year's Eve dinner followed by a party with a DJ set by fabris_uncle at Pastificio San Lorenzo, with a vegetarian menu available on request and bookings only online.",
-    "source": "https://www.instagram.com/p/DgiYlGEiNQI/"
+    "description": "Pastificio San Lorenzo hosts a New Year's Eve dinner followed by a party.",
+    "source": "https://www.instagram.com/p/Dg7DZTGiLwe/"
   },
   {
     "id": "ig_DgpUjdMI5Af_2026-12-31",
