@@ -1,25 +1,5 @@
 [
   {
-    "id": "ig_DgsWW17qxDu_2026-12-15",
-    "venueId": "60",
-    "venueName": "Scambio",
-    "title": "Calici & Panini",
-    "date": "2026-12-15",
-    "time": "19:00",
-    "description": "A themed evening at Scambio in Rome on December 15, with all drinks priced at 7 € and sandwiches such as pastrami pizza, Philly cheese steak, and grilled cheese, no reservation needed.",
-    "source": "https://www.instagram.com/p/DgsWW17qxDu/"
-  },
-  {
-    "id": "ig_DguhrliNzhI_2026-12-15",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Azienda Agricola Macciocca Wine Tasting",
-    "date": "2026-12-15",
-    "time": "19:00",
-    "description": "Winemaker Mario Macciocca presents his wines and olive oil, paired with a dedicated menu from La Berta's kitchen, for a €25 tasting with limited seats and mandatory booking.",
-    "source": "https://www.instagram.com/p/DguhrliNzhI/"
-  },
-  {
     "id": "ig_Dg7GZxSpTiB_2026-12-16",
     "venueId": "103",
     "venueName": "Vinificio",
@@ -130,6 +110,36 @@
     "source": "https://www.instagram.com/p/DghLohQxVMw/"
   },
   {
+    "id": "ig_Dg9-35IxRDC_2026-12-17",
+    "venueId": "9",
+    "venueName": "La Berta",
+    "title": "Toca Raul! (Wolfman Bob & Elvis Delmar) - Window Crew Indoor Edition",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "description": "Elvis Delmar and Wolfman Bob close the Window Crew series at La Berta with Toca Raul!, a vinyl dj set of Brazilian music spanning tropical, psychedelic, funk and Afro-Latin sounds.",
+    "source": "https://www.instagram.com/p/Dg9-35IxRDC/"
+  },
+  {
+    "id": "ig_Dg79Ei3o9aY_2026-12-17",
+    "venueId": "53",
+    "venueName": "Bibo",
+    "title": "Bibo merch launch with Tunes DJ Set (Italodisco)",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "description": "Bibo celebrates the opening of its new merch with an Italodisco DJ set by Tunes, plus a special offer of one cicchetto and one drink for €10 from 8 PM.",
+    "source": "https://www.instagram.com/p/Dg79Ei3o9aY/"
+  },
+  {
+    "id": "ig_Dg98SQKI2aQ_2026-12-18",
+    "venueId": "82",
+    "venueName": "Solovino",
+    "title": "Il Natalone di Solovino",
+    "date": "2026-12-18",
+    "time": null,
+    "description": "A Christmas-themed evening at Solovino, billed as \"Il Natalone di Solovino\" and promoted with a festive poster.",
+    "source": "https://www.instagram.com/p/Dg98SQKI2aQ/"
+  },
+  {
     "id": "ig_DgsB9h7ojk7_2026-12-18",
     "venueId": "242",
     "venueName": "Nata Wine Bar",
@@ -210,6 +220,26 @@
     "source": "https://www.instagram.com/p/Dg7yZ79Rme2/"
   },
   {
+    "id": "ig_Dg-NSLUiH83_2026-12-20",
+    "venueId": "5",
+    "venueName": "33 Giri",
+    "title": "Brunch & Magazines",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "description": "A relaxed Sunday brunch with edicolaerno, featuring a selection of magazines available to shop at special prices.",
+    "source": "https://www.instagram.com/p/Dg-NSLUiH83/"
+  },
+  {
+    "id": "ig_Dg-ddwiIwGF_2026-12-20",
+    "venueId": "4",
+    "venueName": "Cecafumo",
+    "title": "L'Angolo dei Regali",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "description": "A Christmas gift corner at Cecafumo Vineria featuring local creators' crafts, sweets, ceramics, accessories, plants, jewelry, and T-shirts and sweatshirts supporting educational poverty programs, with wine served.",
+    "source": "https://www.instagram.com/p/Dg-ddwiIwGF/"
+  },
+  {
     "id": "ig_Dg7Ih-rHCTg_2026-12-22",
     "venueId": "144",
     "venueName": "Bauhaus",
@@ -220,14 +250,24 @@
     "source": "https://www.instagram.com/p/Dg7Ih-rHCTg/"
   },
   {
-    "id": "ig_DgZgGcQIq96_2026-12-23",
+    "id": "ig_Dg99GEGBxl3_2026-12-22",
+    "venueId": "145",
+    "venueName": "Spigolo",
+    "title": "Quizzettone Natalizio",
+    "date": "2026-12-22",
+    "time": "19:00",
+    "description": "A Christmas quiz night at Spigolo where you can play solo or with friends, and the winner takes home a one-week trip for four. Booking is required.",
+    "source": "https://www.instagram.com/p/Dg99GEGBxl3/"
+  },
+  {
+    "id": "ig_Dg9liTKoZZs_2026-12-23",
     "venueId": "48",
     "venueName": "Concreto",
-    "title": "Tanti Auguri Concreto +2",
+    "title": "Concreto's 2nd Birthday Celebration",
     "date": "2026-12-23",
     "time": "18:00",
-    "description": "A special celebration evening marking Concreto's second anniversary, held alongside the holiday schedule.",
-    "source": "https://www.instagram.com/p/DgZgGcQIq96/"
+    "description": "Concreto celebrates its second anniversary with a toast and greetings, with all wine by the glass at 5€ and reservations available for a table.",
+    "source": "https://www.instagram.com/p/Dg9liTKoZZs/"
   },
   {
     "id": "ig_DgqIgzgCJX4_2026-12-24",
