@@ -1,65 +1,5 @@
 [
   {
-    "id": "ig_Dg7GZxSpTiB_2026-12-16",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "Vinificio Frizzante",
-    "date": "2026-12-16",
-    "time": null,
-    "description": "A sparkling wine event at Vinificio as part of this week's agenda.",
-    "source": "https://www.instagram.com/p/Dg7GZxSpTiB/"
-  },
-  {
-    "id": "ig_DgqMOYdj_xV_2026-12-16",
-    "venueId": "287",
-    "venueName": "Lidkoeb",
-    "title": "Irish Music Night at Lidkoeb",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "description": "Live Irish music returns to Lidkoeb with Guinness and good tunes, from 19:00 to 22:00; booking through the link in bio is recommended.",
-    "source": "https://www.instagram.com/p/DgqMOYdj_xV/"
-  },
-  {
-    "id": "ig_Dguxaf1jbaF_2026-12-16",
-    "venueId": "107",
-    "venueName": "Slice & Fries",
-    "title": "A Full Pie of Guests, Ep. 2 with Farorome",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "description": "The second guest night of the 'A Full Pie of Guests' series at Slice & Fries, featuring Farorome, with reservations via DM and the menu included in the post.",
-    "source": "https://www.instagram.com/p/Dguxaf1jbaF/"
-  },
-  {
-    "id": "ig_Dg8T2E9Bj1__2026-12-16",
-    "venueId": "52",
-    "venueName": "Run by Nuns",
-    "title": "Greek Night",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "description": "A pre-Christmas Greek night at Run by Nuns with pita and feta, porchetta gyro bites, loukoumades, tsipouro, mastiha cocktails, Greek wines, and music from alternative to folk.",
-    "source": "https://www.instagram.com/p/Dg8T2E9Bj1_/"
-  },
-  {
-    "id": "ig_Dg8DumECCzI_2026-12-16",
-    "venueId": "53",
-    "venueName": "Bibo",
-    "title": "Tasting Dinner with Ca' Sciamapagne Winemaker and Pan de Roma Panettoni",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "description": "A tasting dinner with the winemaker of Ca' Sciamapagne and artisan Pan de Roma panettoni, followed by a raffle for guests who dine.",
-    "source": "https://www.instagram.com/p/Dg8DumECCzI/"
-  },
-  {
-    "id": "ig_DguplRBAO_V_2026-12-16",
-    "venueId": "254",
-    "venueName": "Zé dos Bois",
-    "title": "Or Sobre Blau + Filipe Felizardo",
-    "date": "2026-12-16",
-    "time": "21:00",
-    "description": "Or Sobre Blau present their recently released album 'Making Friends', followed by Filipe Felizardo performing FIÈVRE, a piece for guitars and percussion.",
-    "source": "https://www.instagram.com/p/DguplRBAO_V/"
-  },
-  {
     "id": "ig_Dg2Jebkt9_Y_2026-12-17",
     "venueId": "33",
     "venueName": "Santini",
@@ -100,6 +40,16 @@
     "source": "https://www.instagram.com/p/Dg5kX1hAIPt/"
   },
   {
+    "id": "ig_DhA1W5utVG1_2026-12-17",
+    "venueId": "52",
+    "venueName": "Run by Nuns",
+    "title": "Unholy Night",
+    "date": "2026-12-17",
+    "time": "19:30",
+    "description": "The Run by Nuns holiday party at Via Ezio 21 in Prati, with a DJ, cocktails and wine, and canapés on the house.",
+    "source": "https://www.instagram.com/p/DhA1W5utVG1/"
+  },
+  {
     "id": "ig_DghLohQxVMw_2026-12-17",
     "venueId": "281",
     "venueName": "Terroiristen",
@@ -130,16 +80,6 @@
     "source": "https://www.instagram.com/p/Dg79Ei3o9aY/"
   },
   {
-    "id": "ig_Dg98SQKI2aQ_2026-12-18",
-    "venueId": "82",
-    "venueName": "Solovino",
-    "title": "Il Natalone di Solovino",
-    "date": "2026-12-18",
-    "time": null,
-    "description": "A Christmas-themed evening at Solovino, billed as \"Il Natalone di Solovino\" and promoted with a festive poster.",
-    "source": "https://www.instagram.com/p/Dg98SQKI2aQ/"
-  },
-  {
     "id": "ig_DgsB9h7ojk7_2026-12-18",
     "venueId": "242",
     "venueName": "Nata Wine Bar",
@@ -148,6 +88,16 @@
     "time": "17:00",
     "description": "Christmas party at Nata Wine Bar with magnums all night, DJs fedeprema_ and michaelprobinsonii back to back from 7pm, and the Nata team celebrating with guests.",
     "source": "https://www.instagram.com/p/DgsB9h7ojk7/"
+  },
+  {
+    "id": "ig_DhAASkAId05_2026-12-18",
+    "venueId": "82",
+    "venueName": "Solovino",
+    "title": "Il Natalone di Solovino",
+    "date": "2026-12-18",
+    "time": "18:00",
+    "description": "A retro 1980s Christmas party with ugly sweater contests, festive music, wine by the glass for €20, and a surprise gift raffle.",
+    "source": "https://www.instagram.com/p/DhAASkAId05/"
   },
   {
     "id": "ig_Dgu6eaeOzKj_2026-12-18",
@@ -230,6 +180,16 @@
     "source": "https://www.instagram.com/p/Dg-NSLUiH83/"
   },
   {
+    "id": "ig_DhAa7ZCDZo6_2026-12-20",
+    "venueId": "43",
+    "venueName": "Bar Sogno",
+    "title": "Vinyl Morning",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "description": "Coffee, brunch and a vinyl set with Xixi Z at Bar Sogno, with limited seats and bookings via DM or WhatsApp.",
+    "source": "https://www.instagram.com/p/DhAa7ZCDZo6/"
+  },
+  {
     "id": "ig_Dg-ddwiIwGF_2026-12-20",
     "venueId": "4",
     "venueName": "Cecafumo",
@@ -240,14 +200,44 @@
     "source": "https://www.instagram.com/p/Dg-ddwiIwGF/"
   },
   {
-    "id": "ig_Dg7Ih-rHCTg_2026-12-22",
+    "id": "ig_DhBGH9UIJ1d_2026-12-20",
+    "venueId": "6",
+    "venueName": "Punto Fermo",
+    "title": "Sunday Morning Club: Merry Christmas! Chapter 2",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "description": "A holiday DJ set by Ginevra & Gabri Capponi at Punto Fermo, running from 5 pm to 10 pm.",
+    "source": "https://www.instagram.com/p/DhBGH9UIJ1d/"
+  },
+  {
+    "id": "ig_DhA24HgiAYo_2026-12-21",
+    "venueId": "8",
+    "venueName": "Fischio",
+    "title": "Wine Tasting at Cantina Pipistrello",
+    "date": "2026-12-21",
+    "time": "19:30",
+    "description": "A nine-wine tasting with robertolopinto91 and gregoryviteri, six of them served blind, with a small snack, starting at Fischio before moving to Cantina Pipistrello. Booking is required via WhatsApp.",
+    "source": "https://www.instagram.com/p/DhA24HgiAYo/"
+  },
+  {
+    "id": "ig_DhAxhP4J2-L_2026-12-22",
     "venueId": "144",
     "venueName": "Bauhaus",
-    "title": "Panettone Xmas Tea",
+    "title": "DIFFUSIONE",
     "date": "2026-12-22",
     "time": null,
-    "description": "A Christmas tea service paired with panettone at Biffi.",
-    "source": "https://www.instagram.com/p/Dg7Ih-rHCTg/"
+    "description": "The last DIFFUSIONE night of 2026 at /BAUHAUS in Rome, a music and sharing event featuring Adriano Leone, CAM and Davidedic.",
+    "source": "https://www.instagram.com/p/DhAxhP4J2-L/"
+  },
+  {
+    "id": "ig_DhAdtPbAPL__2026-12-22",
+    "venueId": "2",
+    "venueName": "Ruvido",
+    "title": "RUVIDO feat. sciccherie_solocosebuone",
+    "date": "2026-12-22",
+    "time": "18:30",
+    "description": "RUVIDO teams up with Sciccherie for an evening at Sciccherie in Via Metauro 55, with wine from Sciccherie and an à la carte menu prepared by RUVIDO.",
+    "source": "https://www.instagram.com/p/DhAdtPbAPL_/"
   },
   {
     "id": "ig_Dg99GEGBxl3_2026-12-22",
@@ -260,6 +250,16 @@
     "source": "https://www.instagram.com/p/Dg99GEGBxl3/"
   },
   {
+    "id": "ig_DhAaX3upSHB_2026-12-23",
+    "venueId": "103",
+    "venueName": "Vinificio",
+    "title": "La Solita Tombolata",
+    "date": "2026-12-23",
+    "time": null,
+    "description": "A pre-Christmas bingo night with wine by Ceretto Terroirs, prizes and cotillon from the Langhe, and a bar run by Bucce.",
+    "source": "https://www.instagram.com/p/DhAaX3upSHB/"
+  },
+  {
     "id": "ig_Dg9liTKoZZs_2026-12-23",
     "venueId": "48",
     "venueName": "Concreto",
@@ -268,6 +268,16 @@
     "time": "18:00",
     "description": "Concreto celebrates its second anniversary with a toast and greetings, with all wine by the glass at 5€ and reservations available for a table.",
     "source": "https://www.instagram.com/p/Dg9liTKoZZs/"
+  },
+  {
+    "id": "ig_DhBRd8uR3er_2026-12-23",
+    "venueId": "9",
+    "venueName": "La Berta",
+    "title": "Frittini & Bollicine",
+    "date": "2026-12-23",
+    "time": "19:00",
+    "description": "A pre-Christmas sparkling wine tasting at La Berta, with small fried bites from the kitchen paired with pét-nat, classic method, ancestral and charmat wines.",
+    "source": "https://www.instagram.com/p/DhBRd8uR3er/"
   },
   {
     "id": "ig_DgqIgzgCJX4_2026-12-24",
@@ -288,6 +298,16 @@
     "time": null,
     "description": "A special Christmas Eve menu at Vanda in Trastevere, featuring frittura di paranza, spaghetti vongole e bottarga, capitone alla romana, and a chocolate sphere with raspberry and hazelnut.",
     "source": "https://www.instagram.com/p/DgzmddaoeSe/"
+  },
+  {
+    "id": "ig_DhAg-KkCGSg_2026-12-24",
+    "venueId": "70",
+    "venueName": "Tante Care Cose",
+    "title": "Little Christmas Lunch",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "description": "A Christmas brunch from 11 AM to 5 PM with sparkling wine, small dishes, a raffle, bingo and a performance, held at Via Carlo Errera 46.",
+    "source": "https://www.instagram.com/p/DhAg-KkCGSg/"
   },
   {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
