@@ -1,85 +1,5 @@
 [
   {
-    "id": "ig_Dg2Jebkt9_Y_2026-12-17",
-    "venueId": "33",
-    "venueName": "Santini",
-    "title": "Santini Monte Mario Opening",
-    "date": "2026-12-17",
-    "time": null,
-    "description": "Santini opens its new Monte Mario location in Piazza Walter Rossi, with reservations available from the post date.",
-    "source": "https://www.instagram.com/p/Dg2Jebkt9_Y/"
-  },
-  {
-    "id": "ig_Dg7MVu4hyXb_2026-12-17",
-    "venueId": "72",
-    "venueName": "Prato",
-    "title": "SUPERSOUND by Les Inferno",
-    "date": "2026-12-17",
-    "time": "17:00",
-    "description": "A special vinyl-only selection of Afro American music, curated by Les Inferno at Prato.",
-    "source": "https://www.instagram.com/p/Dg7MVu4hyXb/"
-  },
-  {
-    "id": "ig_DgzgmDOiBHq_2026-12-17",
-    "venueId": "104",
-    "venueName": "Sospeso",
-    "title": "DJ set with Sandra Mason",
-    "date": "2026-12-17",
-    "time": "18:00",
-    "description": "Sospeso hosts a DJ set by Sandra Mason, presented alongside a small release of illustrated posters from the collaboration with valeria_cun.to.",
-    "source": "https://www.instagram.com/p/DgzgmDOiBHq/"
-  },
-  {
-    "id": "ig_Dg5kX1hAIPt_2026-12-17",
-    "venueId": "68",
-    "venueName": "Slargo",
-    "title": "Slargo x Strato: stratolasagna",
-    "date": "2026-12-17",
-    "time": "18:00",
-    "description": "Slargo and Strato team up for a one-day special at Largo Ravenna 10, where the lasagna takes a new form as the stratolasagna, while supplies last.",
-    "source": "https://www.instagram.com/p/Dg5kX1hAIPt/"
-  },
-  {
-    "id": "ig_DhA1W5utVG1_2026-12-17",
-    "venueId": "52",
-    "venueName": "Run by Nuns",
-    "title": "Unholy Night",
-    "date": "2026-12-17",
-    "time": "19:30",
-    "description": "The Run by Nuns holiday party at Via Ezio 21 in Prati, with a DJ, cocktails and wine, and canapés on the house.",
-    "source": "https://www.instagram.com/p/DhA1W5utVG1/"
-  },
-  {
-    "id": "ig_DghLohQxVMw_2026-12-17",
-    "venueId": "281",
-    "venueName": "Terroiristen",
-    "title": "Christmas Jazz Night",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "description": "Annual Christmas jazz night in the low basement with Claus Waidtløw on tenor sax, Rune Fog-Nielsen on double bass and Terkel Nørgaard on drums, playing from 8 to 10 PM, free entry with table reservations recommended.",
-    "source": "https://www.instagram.com/p/DghLohQxVMw/"
-  },
-  {
-    "id": "ig_Dg9-35IxRDC_2026-12-17",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Toca Raul! (Wolfman Bob & Elvis Delmar) - Window Crew Indoor Edition",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "description": "Elvis Delmar and Wolfman Bob close the Window Crew series at La Berta with Toca Raul!, a vinyl dj set of Brazilian music spanning tropical, psychedelic, funk and Afro-Latin sounds.",
-    "source": "https://www.instagram.com/p/Dg9-35IxRDC/"
-  },
-  {
-    "id": "ig_Dg79Ei3o9aY_2026-12-17",
-    "venueId": "53",
-    "venueName": "Bibo",
-    "title": "Bibo merch launch with Tunes DJ Set (Italodisco)",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "description": "Bibo celebrates the opening of its new merch with an Italodisco DJ set by Tunes, plus a special offer of one cicchetto and one drink for €10 from 8 PM.",
-    "source": "https://www.instagram.com/p/Dg79Ei3o9aY/"
-  },
-  {
     "id": "ig_DgsB9h7ojk7_2026-12-18",
     "venueId": "242",
     "venueName": "Nata Wine Bar",
@@ -98,6 +18,26 @@
     "time": "18:00",
     "description": "A retro 1980s Christmas party with ugly sweater contests, festive music, wine by the glass for €20, and a surprise gift raffle.",
     "source": "https://www.instagram.com/p/DhAASkAId05/"
+  },
+  {
+    "id": "ig_DhC6hOkhqnO_2026-12-18",
+    "venueId": "33",
+    "venueName": "Santini",
+    "title": "Grand opening of Santini Monte Mario, with pizza and fried food",
+    "date": "2026-12-18",
+    "time": "18:00",
+    "description": "Santini opens its new Monte Mario location with free pizza and artisan fried food starting at 18:00.",
+    "source": "https://www.instagram.com/reel/DhC6hOkhqnO/"
+  },
+  {
+    "id": "ig_DhDKyUktGiX_2026-12-18",
+    "venueId": "43",
+    "venueName": "Bar Sogno",
+    "title": "Granja Farm x Bar Sogno: Granja Farmer wine tasting",
+    "date": "2026-12-18",
+    "time": "18:00",
+    "description": "A wine night at Bar Sogno featuring labels from granja__farmer served by the glass, straight from Val di Susa.",
+    "source": "https://www.instagram.com/p/DhDKyUktGiX/"
   },
   {
     "id": "ig_Dgu6eaeOzKj_2026-12-18",
@@ -210,6 +150,16 @@
     "source": "https://www.instagram.com/p/DhBGH9UIJ1d/"
   },
   {
+    "id": "ig_DhDHvCugpll_2026-12-20",
+    "venueId": "114",
+    "venueName": "Beer Social Club",
+    "title": "Christmas Market",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "description": "A Christmas market at Viale Pinturicchio 75d from 17:00 to 22:00, with vintage stalls from Black Sheep Vintage and an exhibition by Emanuele and Matteo Palucci.",
+    "source": "https://www.instagram.com/p/DhDHvCugpll/"
+  },
+  {
     "id": "ig_DhA24HgiAYo_2026-12-21",
     "venueId": "8",
     "venueName": "Fischio",
@@ -248,6 +198,16 @@
     "time": "19:00",
     "description": "A Christmas quiz night at Spigolo where you can play solo or with friends, and the winner takes home a one-week trip for four. Booking is required.",
     "source": "https://www.instagram.com/p/Dg99GEGBxl3/"
+  },
+  {
+    "id": "ig_DhDHasSjcy2_2026-12-22",
+    "venueId": "101",
+    "venueName": "Frissón",
+    "title": "VIGNERÓNS ep.05 with Canlibero",
+    "date": "2026-12-22",
+    "time": "19:00",
+    "description": "A pre-Christmas wine evening with the natural Sannio winery Canlibero, pairing its biodynamic, low-intervention wines with an aperitif and dinner.",
+    "source": "https://www.instagram.com/p/DhDHasSjcy2/"
   },
   {
     "id": "ig_DhAaX3upSHB_2026-12-23",
@@ -310,6 +270,16 @@
     "source": "https://www.instagram.com/p/DhAg-KkCGSg/"
   },
   {
+    "id": "ig_DhEUXV1DaGm_2026-12-24",
+    "venueId": "106",
+    "venueName": "Vigneto",
+    "title": "Colazione dei Campioni 2026",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "description": "A Christmas Eve champagne and oyster event running from 11am to 8pm, with cocktails by the bar team and special bottles and Magnums while stocks last.",
+    "source": "https://www.instagram.com/p/DhEUXV1DaGm/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -348,6 +318,16 @@
     "time": null,
     "description": "A special St. Stephen's Day menu at Casa Matti, with potato and leek terrine, tortellini in broth, roast guinea fowl with cauliflower, and panettone, zabaione and chocolate, for €55 per person, with bookings open.",
     "source": "https://www.instagram.com/p/Dgz80JNhTnv/"
+  },
+  {
+    "id": "ig_DhC2jUuGl7m_2026-12-28",
+    "venueId": "42",
+    "venueName": "La Differenza",
+    "title": "The Holy Trinity: DJ set by Lela Xein",
+    "date": "2026-12-28",
+    "time": "17:00",
+    "description": "A DJ set by Lela Xein at La Differenza, part of 'The Holy Trinity' with 180 Grammi pizzeria romana and Retrobottega, running from 17:00 to 22:00.",
+    "source": "https://www.instagram.com/p/DhC2jUuGl7m/"
   },
   {
     "id": "ig_Dgae496NAss_2026-12-30",
