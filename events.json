@@ -1,55 +1,5 @@
 [
   {
-    "id": "ig_DgsB9h7ojk7_2026-12-18",
-    "venueId": "242",
-    "venueName": "Nata Wine Bar",
-    "title": "Nata Christmas Party",
-    "date": "2026-12-18",
-    "time": "17:00",
-    "description": "Christmas party at Nata Wine Bar with magnums all night, DJs fedeprema_ and michaelprobinsonii back to back from 7pm, and the Nata team celebrating with guests.",
-    "source": "https://www.instagram.com/p/DgsB9h7ojk7/"
-  },
-  {
-    "id": "ig_DhAASkAId05_2026-12-18",
-    "venueId": "82",
-    "venueName": "Solovino",
-    "title": "Il Natalone di Solovino",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "description": "A retro 1980s Christmas party with ugly sweater contests, festive music, wine by the glass for €20, and a surprise gift raffle.",
-    "source": "https://www.instagram.com/p/DhAASkAId05/"
-  },
-  {
-    "id": "ig_DhC6hOkhqnO_2026-12-18",
-    "venueId": "33",
-    "venueName": "Santini",
-    "title": "Grand opening of Santini Monte Mario, with pizza and fried food",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "description": "Santini opens its new Monte Mario location with free pizza and artisan fried food starting at 18:00.",
-    "source": "https://www.instagram.com/reel/DhC6hOkhqnO/"
-  },
-  {
-    "id": "ig_DhDKyUktGiX_2026-12-18",
-    "venueId": "43",
-    "venueName": "Bar Sogno",
-    "title": "Granja Farm x Bar Sogno: Granja Farmer wine tasting",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "description": "A wine night at Bar Sogno featuring labels from granja__farmer served by the glass, straight from Val di Susa.",
-    "source": "https://www.instagram.com/p/DhDKyUktGiX/"
-  },
-  {
-    "id": "ig_Dgu6eaeOzKj_2026-12-18",
-    "venueId": "51",
-    "venueName": "Faro",
-    "title": "Faro's 10th Birthday Party",
-    "date": "2026-12-18",
-    "time": "19:00",
-    "description": "Faro celebrates its tenth anniversary with DJ sets by Sulis, VSC and Mantis, a secret guest performing at 21:30, and a night of music, gadgets and dancing.",
-    "source": "https://www.instagram.com/p/Dgu6eaeOzKj/"
-  },
-  {
     "id": "ig_Dg2PgrciLTJ_2026-12-19",
     "venueId": "80",
     "venueName": "Forno Ritorno",
@@ -181,12 +131,12 @@
   },
   {
     "id": "ig_DhAdtPbAPL__2026-12-22",
-    "venueId": "2",
-    "venueName": "Ruvido",
-    "title": "RUVIDO feat. sciccherie_solocosebuone",
+    "venueId": "437",
+    "venueName": "Sciccherie",
+    "title": "RUVIDO feat. Sciccherie",
     "date": "2026-12-22",
     "time": "18:30",
-    "description": "RUVIDO teams up with Sciccherie for an evening at Sciccherie in Via Metauro 55, with wine from Sciccherie and an à la carte menu prepared by RUVIDO.",
+    "description": "A joint evening where Sciccherie provides the wine and Ruvido prepares an à la carte menu, starting at 6:30 PM.",
     "source": "https://www.instagram.com/p/DhAdtPbAPL_/"
   },
   {
@@ -220,6 +170,16 @@
     "source": "https://www.instagram.com/p/DhAaX3upSHB/"
   },
   {
+    "id": "ig_DhGa0pTJLGZ_2026-12-23",
+    "venueId": "72",
+    "venueName": "Prato",
+    "title": "Champagne & Mortadella",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "description": "A Christmas-week champagne and mortadella tasting at the kiosk in Piazzale Maresciallo Giardino, Prato, from 5 to 11 pm, with Gran Mortadella and interesting bubbles.",
+    "source": "https://www.instagram.com/p/DhGa0pTJLGZ/"
+  },
+  {
     "id": "ig_Dg9liTKoZZs_2026-12-23",
     "venueId": "48",
     "venueName": "Concreto",
@@ -228,6 +188,16 @@
     "time": "18:00",
     "description": "Concreto celebrates its second anniversary with a toast and greetings, with all wine by the glass at 5€ and reservations available for a table.",
     "source": "https://www.instagram.com/p/Dg9liTKoZZs/"
+  },
+  {
+    "id": "ig_DhGHKlECPwE_2026-12-23",
+    "venueId": "69",
+    "venueName": "Al Sospiro",
+    "title": "Al Sospiro 2nd Anniversary Party",
+    "date": "2026-12-23",
+    "time": "18:30",
+    "description": "Al Sospiro celebrates its second birthday with wine, food, and a surprise DJ set.",
+    "source": "https://www.instagram.com/p/DhGHKlECPwE/"
   },
   {
     "id": "ig_DhBRd8uR3er_2026-12-23",
@@ -280,6 +250,36 @@
     "source": "https://www.instagram.com/p/DhEUXV1DaGm/"
   },
   {
+    "id": "ig_DhFmIeygusi_2026-12-24",
+    "venueId": "60",
+    "venueName": "Scambio",
+    "title": "Christmas Brunch",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "description": "A special Christmas brunch at Scambio in Rome, served as a shared four-course meal plus dessert, by reservation only, from 11:00 to 15:00.",
+    "source": "https://www.instagram.com/p/DhFmIeygusi/"
+  },
+  {
+    "id": "ig_DhGFiYnIgXe_2026-12-24",
+    "venueId": "104",
+    "venueName": "Sospeso",
+    "title": "Sospeso: Acid B, DNA, Pachino, Babylon Is Dangerous",
+    "date": "2026-12-24",
+    "time": "12:00",
+    "description": "A lineup event with Acid B, DNA, Pachino and Babylon Is Dangerous, which the flyer marks as \"SOSPESO\" (suspended), so it may have been postponed or cancelled.",
+    "source": "https://www.instagram.com/p/DhGFiYnIgXe/"
+  },
+  {
+    "id": "ig_DhGFst0g1W1_2026-12-24",
+    "venueId": "68",
+    "venueName": "Slargo",
+    "title": "Drunk Before Christmas",
+    "date": "2026-12-24",
+    "time": "16:00",
+    "description": "Slargo is open from 4 PM until dinner on Christmas Eve for a themed day with a raffle and other prize games, and the first prize is a big one.",
+    "source": "https://www.instagram.com/p/DhGFst0g1W1/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -308,6 +308,26 @@
     "time": null,
     "description": "Vanda is serving a special Christmas lunch menu with fried pulled meat croquettes, tortellini in capon and veal broth, stuffed guinea hen, and a chocolate sphere with raspberry and hazelnut.",
     "source": "https://www.instagram.com/p/Dg2k2hqIHmZ/"
+  },
+  {
+    "id": "ig_DhFmLJUAFze_2026-12-25",
+    "venueId": "44",
+    "venueName": "Anni e Bicchieri",
+    "title": "Christmas Lunch",
+    "date": "2026-12-25",
+    "time": null,
+    "description": "Christmas Day lunch at Anni e Bicchieri with the à la carte menu plus some special dishes created for the occasion, with table reservations recommended.",
+    "source": "https://www.instagram.com/p/DhFmLJUAFze/"
+  },
+  {
+    "id": "ig_DhDDJ91oHvG_2026-12-25",
+    "venueId": "434",
+    "venueName": "Bivio",
+    "title": "Christmas Lunch at Bivio",
+    "date": "2026-12-25",
+    "time": "13:00",
+    "description": "A special Christmas Day lunch with a set menu at 55€ per person, where guests can eat and toast together; bookings via DM or phone.",
+    "source": "https://www.instagram.com/p/DhDDJ91oHvG/"
   },
   {
     "id": "ig_Dgz80JNhTnv_2026-12-26",
@@ -498,6 +518,16 @@
     "time": null,
     "description": "A New Year's Eve party at Bivio with live music until late, with a mandatory reservation and a price of 95€ per person.",
     "source": "https://www.instagram.com/p/Dg2c6L3CI9I/"
+  },
+  {
+    "id": "ig_DhAwSATtLBV_2026-12-31",
+    "venueId": "438",
+    "venueName": "Drink Kong",
+    "title": "New Year's Eve at Drink Kong",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "Drink Kong is open on New Year's Eve for an aperitif, dinner and after-dinner drinks, with reservations and walk-ins welcome.",
+    "source": "https://www.instagram.com/p/DhAwSATtLBV/"
   },
   {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
