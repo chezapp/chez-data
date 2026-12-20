@@ -1,45 +1,5 @@
 [
   {
-    "id": "ig_Dg2PgrciLTJ_2026-12-19",
-    "venueId": "80",
-    "venueName": "Forno Ritorno",
-    "title": "Xmas Brunch",
-    "date": "2026-12-19",
-    "time": "11:00",
-    "description": "A Christmas brunch by Quasi Quasi Sandwich and Forno Ritorno, featuring panettone toast and fried chicken; reservations are recommended.",
-    "source": "https://www.instagram.com/p/Dg2PgrciLTJ/"
-  },
-  {
-    "id": "ig_Dg4nUuVFm1P_2026-12-19",
-    "venueId": "101",
-    "venueName": "Frissón",
-    "title": "Listening Session: Swordfishtrombones",
-    "date": "2026-12-19",
-    "time": "11:00",
-    "description": "A listening session curated by Enzo Abbate of Studio 33, exploring Tom Waits' 1983 album Swordfishtrombones and its experimental sounds and theatrical storytelling.",
-    "source": "https://www.instagram.com/p/Dg4nUuVFm1P/"
-  },
-  {
-    "id": "ig_DgsmDpFMfAU_2026-12-19",
-    "venueId": "214",
-    "venueName": "The Folks",
-    "title": "The Art of Fermentation Workshop with Seena Table x The Folks",
-    "date": "2026-12-19",
-    "time": "15:00",
-    "description": "A hands-on workshop at The Folks Santos where you make your own jar of fermented seasonal vegetables to take home (€35 per person, limited seats, reservations via the link in bio).",
-    "source": "https://www.instagram.com/reel/DgsmDpFMfAU/"
-  },
-  {
-    "id": "ig_Dg41RO8BHO8_2026-12-19",
-    "venueId": "145",
-    "venueName": "Spigolo",
-    "title": "Tombolata (Bingo Night) at Spigolo",
-    "date": "2026-12-19",
-    "time": "19:00",
-    "description": "A bingo night hosted by Spigolo, led by andreafrancesco1518, with strong alcoholic prizes and free entry, though seats are nearly sold out.",
-    "source": "https://www.instagram.com/p/Dg41RO8BHO8/"
-  },
-  {
     "id": "ig_DgaviVcgUb1_2026-12-20",
     "venueId": "145",
     "venueName": "Spigolo",
@@ -130,14 +90,14 @@
     "source": "https://www.instagram.com/p/DhAxhP4J2-L/"
   },
   {
-    "id": "ig_DhAdtPbAPL__2026-12-22",
+    "id": "ig_DhIegpDIheG_2026-12-22",
     "venueId": "437",
     "venueName": "Sciccherie",
-    "title": "RUVIDO feat. Sciccherie",
+    "title": "Ruvido × Sciccherie evening",
     "date": "2026-12-22",
     "time": "18:30",
-    "description": "A joint evening where Sciccherie provides the wine and Ruvido prepares an à la carte menu, starting at 6:30 PM.",
-    "source": "https://www.instagram.com/p/DhAdtPbAPL_/"
+    "description": "Ruvido and Sciccherie invite guests to an evening of food, glasses, and bottles at Via Metauro 55 in Rome, starting at 18:30.",
+    "source": "https://www.instagram.com/p/DhIegpDIheG/"
   },
   {
     "id": "ig_Dg99GEGBxl3_2026-12-22",
@@ -268,6 +228,16 @@
     "time": "12:00",
     "description": "A lineup event with Acid B, DNA, Pachino and Babylon Is Dangerous, which the flyer marks as \"SOSPESO\" (suspended), so it may have been postponed or cancelled.",
     "source": "https://www.instagram.com/p/DhGFiYnIgXe/"
+  },
+  {
+    "id": "ig_DhH36slI3Od_2026-12-24",
+    "venueId": "80",
+    "venueName": "Forno Ritorno",
+    "title": "Sbicchierata at Casa Covelli",
+    "date": "2026-12-24",
+    "time": "12:00",
+    "description": "A family-style Christmas Eve party at Forno Ritorno with Christmas hits, wine, and a festive toast, running from 12 to 16 after a breakfast from 8 to 12.",
+    "source": "https://www.instagram.com/reel/DhH36slI3Od/"
   },
   {
     "id": "ig_DhGFst0g1W1_2026-12-24",
