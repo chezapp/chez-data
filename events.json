@@ -1,75 +1,5 @@
 [
   {
-    "id": "ig_DgaviVcgUb1_2026-12-20",
-    "venueId": "145",
-    "venueName": "Spigolo",
-    "title": "Xmas Bazaar",
-    "date": "2026-12-20",
-    "time": "12:00",
-    "description": "A Christmas market at Spigolo, Piazza Giovanni Cagliero 4, with pop-up stalls from fallo.colcuore, bebo_lab, tomart, karukera, hulapop, cinque ceramica and ceresilvae, plus tarot readings and live pet portraits, from 12:00 to 20:00.",
-    "source": "https://www.instagram.com/p/DgaviVcgUb1/"
-  },
-  {
-    "id": "ig_Dg7yZ79Rme2_2026-12-20",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Tu Sei Balera: Christmas Afternoon at La Berta",
-    "date": "2026-12-20",
-    "time": "12:00",
-    "description": "A Sunday Christmas party at La Berta in Rome with a burraco tournament, DJ set, music, food, and dancing, for people of all ages who love to celebrate together.",
-    "source": "https://www.instagram.com/p/Dg7yZ79Rme2/"
-  },
-  {
-    "id": "ig_Dg-NSLUiH83_2026-12-20",
-    "venueId": "5",
-    "venueName": "33 Giri",
-    "title": "Brunch & Magazines",
-    "date": "2026-12-20",
-    "time": "12:00",
-    "description": "A relaxed Sunday brunch with edicolaerno, featuring a selection of magazines available to shop at special prices.",
-    "source": "https://www.instagram.com/p/Dg-NSLUiH83/"
-  },
-  {
-    "id": "ig_DhAa7ZCDZo6_2026-12-20",
-    "venueId": "43",
-    "venueName": "Bar Sogno",
-    "title": "Vinyl Morning",
-    "date": "2026-12-20",
-    "time": "12:00",
-    "description": "Coffee, brunch and a vinyl set with Xixi Z at Bar Sogno, with limited seats and bookings via DM or WhatsApp.",
-    "source": "https://www.instagram.com/p/DhAa7ZCDZo6/"
-  },
-  {
-    "id": "ig_Dg-ddwiIwGF_2026-12-20",
-    "venueId": "4",
-    "venueName": "Cecafumo",
-    "title": "L'Angolo dei Regali",
-    "date": "2026-12-20",
-    "time": "17:00",
-    "description": "A Christmas gift corner at Cecafumo Vineria featuring local creators' crafts, sweets, ceramics, accessories, plants, jewelry, and T-shirts and sweatshirts supporting educational poverty programs, with wine served.",
-    "source": "https://www.instagram.com/p/Dg-ddwiIwGF/"
-  },
-  {
-    "id": "ig_DhBGH9UIJ1d_2026-12-20",
-    "venueId": "6",
-    "venueName": "Punto Fermo",
-    "title": "Sunday Morning Club: Merry Christmas! Chapter 2",
-    "date": "2026-12-20",
-    "time": "17:00",
-    "description": "A holiday DJ set by Ginevra & Gabri Capponi at Punto Fermo, running from 5 pm to 10 pm.",
-    "source": "https://www.instagram.com/p/DhBGH9UIJ1d/"
-  },
-  {
-    "id": "ig_DhDHvCugpll_2026-12-20",
-    "venueId": "114",
-    "venueName": "Beer Social Club",
-    "title": "Christmas Market",
-    "date": "2026-12-20",
-    "time": "17:00",
-    "description": "A Christmas market at Viale Pinturicchio 75d from 17:00 to 22:00, with vintage stalls from Black Sheep Vintage and an exhibition by Emanuele and Matteo Palucci.",
-    "source": "https://www.instagram.com/p/DhDHvCugpll/"
-  },
-  {
     "id": "ig_DhA24HgiAYo_2026-12-21",
     "venueId": "8",
     "venueName": "Fischio",
@@ -238,6 +168,16 @@
     "time": "12:00",
     "description": "A family-style Christmas Eve party at Forno Ritorno with Christmas hits, wine, and a festive toast, running from 12 to 16 after a breakfast from 8 to 12.",
     "source": "https://www.instagram.com/reel/DhH36slI3Od/"
+  },
+  {
+    "id": "ig_DhM5eq1Ie3O_2026-12-24",
+    "venueId": "4",
+    "venueName": "Cecafumo",
+    "title": "Aperitivo delle Feste",
+    "date": "2026-12-24",
+    "time": "15:00",
+    "description": "A holiday aperitif at Cecafumo Vineria from 3 to 7 pm, a chance to toast the festive season together before the restaurant closes for Christmas.",
+    "source": "https://www.instagram.com/p/DhM5eq1Ie3O/"
   },
   {
     "id": "ig_DhGFst0g1W1_2026-12-24",
@@ -490,14 +430,14 @@
     "source": "https://www.instagram.com/p/Dg2c6L3CI9I/"
   },
   {
-    "id": "ig_DhAwSATtLBV_2026-12-31",
+    "id": "ig_DhK8uEOjT46_2026-12-31",
     "venueId": "438",
     "venueName": "Drink Kong",
-    "title": "New Year's Eve at Drink Kong",
+    "title": "New Year's Eve Celebration",
     "date": "2026-12-31",
     "time": null,
-    "description": "Drink Kong is open on New Year's Eve for an aperitif, dinner and after-dinner drinks, with reservations and walk-ins welcome.",
-    "source": "https://www.instagram.com/p/DhAwSATtLBV/"
+    "description": "Drink Kong Monti and Campo Marzio welcome guests for a New Year's Eve night of cocktails, music and good vibes, with aperitif, dinner and after-dinner, free entry and reservations or walk-ins.",
+    "source": "https://www.instagram.com/p/DhK8uEOjT46/"
   },
   {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
