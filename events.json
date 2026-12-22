@@ -1,15 +1,5 @@
 [
   {
-    "id": "ig_DhA24HgiAYo_2026-12-21",
-    "venueId": "8",
-    "venueName": "Fischio",
-    "title": "Wine Tasting at Cantina Pipistrello",
-    "date": "2026-12-21",
-    "time": "19:30",
-    "description": "A nine-wine tasting with robertolopinto91 and gregoryviteri, six of them served blind, with a small snack, starting at Fischio before moving to Cantina Pipistrello. Booking is required via WhatsApp.",
-    "source": "https://www.instagram.com/p/DhA24HgiAYo/"
-  },
-  {
     "id": "ig_DhAxhP4J2-L_2026-12-22",
     "venueId": "144",
     "venueName": "Bauhaus",
@@ -50,14 +40,14 @@
     "source": "https://www.instagram.com/p/DhDHasSjcy2/"
   },
   {
-    "id": "ig_DhAaX3upSHB_2026-12-23",
+    "id": "ig_DhOBLwLBnlP_2026-12-23",
     "venueId": "103",
     "venueName": "Vinificio",
-    "title": "La Solita Tombolata",
+    "title": "LA SOLITA TOMBOLATA",
     "date": "2026-12-23",
     "time": null,
-    "description": "A pre-Christmas bingo night with wine by Ceretto Terroirs, prizes and cotillon from the Langhe, and a bar run by Bucce.",
-    "source": "https://www.instagram.com/p/DhAaX3upSHB/"
+    "description": "A tombola night hosted by vinificio_roma and bucce__, with prizes and cotillon from relanghe.alba and Ceretto Terroirs.",
+    "source": "https://www.instagram.com/reel/DhOBLwLBnlP/"
   },
   {
     "id": "ig_DhGa0pTJLGZ_2026-12-23",
@@ -80,14 +70,14 @@
     "source": "https://www.instagram.com/p/Dg9liTKoZZs/"
   },
   {
-    "id": "ig_DhGHKlECPwE_2026-12-23",
+    "id": "ig_DhN8REcCWuI_2026-12-23",
     "venueId": "69",
     "venueName": "Al Sospiro",
-    "title": "Al Sospiro 2nd Anniversary Party",
+    "title": "Al Sospiro's 2nd Anniversary",
     "date": "2026-12-23",
     "time": "18:30",
-    "description": "Al Sospiro celebrates its second birthday with wine, food, and a surprise DJ set.",
-    "source": "https://www.instagram.com/p/DhGHKlECPwE/"
+    "description": "Celebration of Al Sospiro's two years with a party starting at 6:30 PM.",
+    "source": "https://www.instagram.com/p/DhN8REcCWuI/"
   },
   {
     "id": "ig_DhBRd8uR3er_2026-12-23",
@@ -180,6 +170,16 @@
     "source": "https://www.instagram.com/p/DhM5eq1Ie3O/"
   },
   {
+    "id": "ig_DhNVmDCpwvq_2026-12-24",
+    "venueId": "7",
+    "venueName": "Angolo Trieste",
+    "title": "Vigilia in Famiglia",
+    "date": "2026-12-24",
+    "time": "15:00",
+    "description": "A pre-Christmas gathering at Angolo Trieste from 15:00 to 20:00, with a small gift for everyone who stops by.",
+    "source": "https://www.instagram.com/p/DhNVmDCpwvq/"
+  },
+  {
     "id": "ig_DhGFst0g1W1_2026-12-24",
     "venueId": "68",
     "venueName": "Slargo",
@@ -248,6 +248,26 @@
     "time": null,
     "description": "A special St. Stephen's Day menu at Casa Matti, with potato and leek terrine, tortellini in broth, roast guinea fowl with cauliflower, and panettone, zabaione and chocolate, for €55 per person, with bookings open.",
     "source": "https://www.instagram.com/p/Dgz80JNhTnv/"
+  },
+  {
+    "id": "ig_DhNAQe6IbW1_2026-12-26",
+    "venueId": "75",
+    "venueName": "Ultimo Banco",
+    "title": "Tombola & Quizzettone",
+    "date": "2026-12-26",
+    "time": "18:00",
+    "description": "An afternoon and evening of tombola, a quiz, cotillion, prizes and drinks at Ultimo Banco, running from 18:00 to 24:00, with bookings recommended.",
+    "source": "https://www.instagram.com/p/DhNAQe6IbW1/"
+  },
+  {
+    "id": "ig_DhNhwJVN_md_2026-12-28",
+    "venueId": "1",
+    "venueName": "Vetro",
+    "title": "Mercante in Fiera with special guests",
+    "date": "2026-12-28",
+    "time": null,
+    "description": "A Mercante in Fiera market day at Vetro on December 28, featuring special guests.",
+    "source": "https://www.instagram.com/p/DhNhwJVN_md/"
   },
   {
     "id": "ig_DhC2jUuGl7m_2026-12-28",
@@ -440,6 +460,16 @@
     "source": "https://www.instagram.com/p/DhK8uEOjT46/"
   },
   {
+    "id": "ig_DhNyWcxDXXw_2026-12-31",
+    "venueId": "96",
+    "venueName": "Nonna Pia",
+    "title": "Capodanno con Nonna",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "A New Year's Eve celebration at Nonna Pia, with the event teased on social media ahead of the holiday.",
+    "source": "https://www.instagram.com/p/DhNyWcxDXXw/"
+  },
+  {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
     "venueId": "393",
     "venueName": "Le Baiser Salé",
@@ -468,6 +498,16 @@
     "time": "18:00",
     "description": "A special New Year's Eve evening at CopperBay with champagne cocktails, Homer Lobster rolls, and three exclusive tiramisu variations, open from 6pm to 2am by reservation.",
     "source": "https://www.instagram.com/p/DgckYHFCDI9/"
+  },
+  {
+    "id": "ig_DhN9uQXJb6t_2026-12-31",
+    "venueId": "84",
+    "venueName": "Il Covino",
+    "title": "Il Covino New Year's Eve: The Anti-Cenone",
+    "date": "2026-12-31",
+    "time": "18:00",
+    "description": "A low-key New Year's Eve at Il Covino with a walk-in aperitivo from 18:00, a 21:00 à la carte dinner for 13 tables (reservation required, with a €30 per-person deposit), and lentils and bubbles at midnight.",
+    "source": "https://www.instagram.com/reel/DhN9uQXJb6t/"
   },
   {
     "id": "ig_DgsmVsQCNsq_2026-12-31",
