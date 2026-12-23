@@ -1,45 +1,5 @@
 [
   {
-    "id": "ig_DhAxhP4J2-L_2026-12-22",
-    "venueId": "144",
-    "venueName": "Bauhaus",
-    "title": "DIFFUSIONE",
-    "date": "2026-12-22",
-    "time": null,
-    "description": "The last DIFFUSIONE night of 2026 at /BAUHAUS in Rome, a music and sharing event featuring Adriano Leone, CAM and Davidedic.",
-    "source": "https://www.instagram.com/p/DhAxhP4J2-L/"
-  },
-  {
-    "id": "ig_DhIegpDIheG_2026-12-22",
-    "venueId": "437",
-    "venueName": "Sciccherie",
-    "title": "Ruvido × Sciccherie evening",
-    "date": "2026-12-22",
-    "time": "18:30",
-    "description": "Ruvido and Sciccherie invite guests to an evening of food, glasses, and bottles at Via Metauro 55 in Rome, starting at 18:30.",
-    "source": "https://www.instagram.com/p/DhIegpDIheG/"
-  },
-  {
-    "id": "ig_Dg99GEGBxl3_2026-12-22",
-    "venueId": "145",
-    "venueName": "Spigolo",
-    "title": "Quizzettone Natalizio",
-    "date": "2026-12-22",
-    "time": "19:00",
-    "description": "A Christmas quiz night at Spigolo where you can play solo or with friends, and the winner takes home a one-week trip for four. Booking is required.",
-    "source": "https://www.instagram.com/p/Dg99GEGBxl3/"
-  },
-  {
-    "id": "ig_DhDHasSjcy2_2026-12-22",
-    "venueId": "101",
-    "venueName": "Frissón",
-    "title": "VIGNERÓNS ep.05 with Canlibero",
-    "date": "2026-12-22",
-    "time": "19:00",
-    "description": "A pre-Christmas wine evening with the natural Sannio winery Canlibero, pairing its biodynamic, low-intervention wines with an aperitif and dinner.",
-    "source": "https://www.instagram.com/p/DhDHasSjcy2/"
-  },
-  {
     "id": "ig_DhOBLwLBnlP_2026-12-23",
     "venueId": "103",
     "venueName": "Vinificio",
@@ -190,6 +150,16 @@
     "source": "https://www.instagram.com/p/DhGFst0g1W1/"
   },
   {
+    "id": "ig_DhQg5kIohV5_2026-12-24",
+    "venueId": "112",
+    "venueName": "Artisan",
+    "title": "Post-Christmas Dinner Celebration",
+    "date": "2026-12-24",
+    "time": "23:00",
+    "description": "The venue's usual get-together for a Christmas Eve celebration, starting at 23:00 after the Christmas dinner.",
+    "source": "https://www.instagram.com/p/DhQg5kIohV5/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -258,6 +228,16 @@
     "time": "18:00",
     "description": "An afternoon and evening of tombola, a quiz, cotillion, prizes and drinks at Ultimo Banco, running from 18:00 to 24:00, with bookings recommended.",
     "source": "https://www.instagram.com/p/DhNAQe6IbW1/"
+  },
+  {
+    "id": "ig_DhP5EbPPwZ-_2026-12-27",
+    "venueId": "74",
+    "venueName": "Sacro",
+    "title": "Sunday Brunch",
+    "date": "2026-12-27",
+    "time": null,
+    "description": "Sacro is open for Sunday Brunch on December 27, while the venue is closed from December 24 to 26.",
+    "source": "https://www.instagram.com/reel/DhP5EbPPwZ-/"
   },
   {
     "id": "ig_DhNhwJVN_md_2026-12-28",
