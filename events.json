@@ -1,55 +1,5 @@
 [
   {
-    "id": "ig_DhOBLwLBnlP_2026-12-23",
-    "venueId": "103",
-    "venueName": "Vinificio",
-    "title": "LA SOLITA TOMBOLATA",
-    "date": "2026-12-23",
-    "time": null,
-    "description": "A tombola night hosted by vinificio_roma and bucce__, with prizes and cotillon from relanghe.alba and Ceretto Terroirs.",
-    "source": "https://www.instagram.com/reel/DhOBLwLBnlP/"
-  },
-  {
-    "id": "ig_DhGa0pTJLGZ_2026-12-23",
-    "venueId": "72",
-    "venueName": "Prato",
-    "title": "Champagne & Mortadella",
-    "date": "2026-12-23",
-    "time": "17:00",
-    "description": "A Christmas-week champagne and mortadella tasting at the kiosk in Piazzale Maresciallo Giardino, Prato, from 5 to 11 pm, with Gran Mortadella and interesting bubbles.",
-    "source": "https://www.instagram.com/p/DhGa0pTJLGZ/"
-  },
-  {
-    "id": "ig_Dg9liTKoZZs_2026-12-23",
-    "venueId": "48",
-    "venueName": "Concreto",
-    "title": "Concreto's 2nd Birthday Celebration",
-    "date": "2026-12-23",
-    "time": "18:00",
-    "description": "Concreto celebrates its second anniversary with a toast and greetings, with all wine by the glass at 5€ and reservations available for a table.",
-    "source": "https://www.instagram.com/p/Dg9liTKoZZs/"
-  },
-  {
-    "id": "ig_DhN8REcCWuI_2026-12-23",
-    "venueId": "69",
-    "venueName": "Al Sospiro",
-    "title": "Al Sospiro's 2nd Anniversary",
-    "date": "2026-12-23",
-    "time": "18:30",
-    "description": "Celebration of Al Sospiro's two years with a party starting at 6:30 PM.",
-    "source": "https://www.instagram.com/p/DhN8REcCWuI/"
-  },
-  {
-    "id": "ig_DhBRd8uR3er_2026-12-23",
-    "venueId": "9",
-    "venueName": "La Berta",
-    "title": "Frittini & Bollicine",
-    "date": "2026-12-23",
-    "time": "19:00",
-    "description": "A pre-Christmas sparkling wine tasting at La Berta, with small fried bites from the kitchen paired with pét-nat, classic method, ancestral and charmat wines.",
-    "source": "https://www.instagram.com/p/DhBRd8uR3er/"
-  },
-  {
     "id": "ig_DgqIgzgCJX4_2026-12-24",
     "venueId": "82",
     "venueName": "Solovino",
@@ -160,6 +110,16 @@
     "source": "https://www.instagram.com/p/DhQg5kIohV5/"
   },
   {
+    "id": "ig_DhS0FMGqNWF_2026-12-24",
+    "venueId": "23",
+    "venueName": "The Barber Shop Speakeasy",
+    "title": "Christmas Opening Night",
+    "date": "2026-12-24",
+    "time": "23:00",
+    "description": "The Barber Shop Speakeasy opens its doors for a special Christmas night at 11 PM, with style.",
+    "source": "https://www.instagram.com/p/DhS0FMGqNWF/"
+  },
+  {
     "id": "ig_DgXP7ptgaUm_2026-12-25",
     "venueId": "54",
     "venueName": "Caligola",
@@ -210,6 +170,16 @@
     "source": "https://www.instagram.com/p/DhDDJ91oHvG/"
   },
   {
+    "id": "ig_DhS4NzkDcxB_2026-12-25",
+    "venueId": "43",
+    "venueName": "Bar Sogno",
+    "title": "Bar Sogno Family Affair",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "description": "A Christmas toast party (Brindisone di Natale) at Bar Sogno, Piazza Galeria 14, running from 19:00 to midnight on December 25.",
+    "source": "https://www.instagram.com/p/DhS4NzkDcxB/"
+  },
+  {
     "id": "ig_Dgz80JNhTnv_2026-12-26",
     "venueId": "110",
     "venueName": "Casa Matti",
@@ -218,6 +188,16 @@
     "time": null,
     "description": "A special St. Stephen's Day menu at Casa Matti, with potato and leek terrine, tortellini in broth, roast guinea fowl with cauliflower, and panettone, zabaione and chocolate, for €55 per person, with bookings open.",
     "source": "https://www.instagram.com/p/Dgz80JNhTnv/"
+  },
+  {
+    "id": "ig_DhSSKRZiA-M_2026-12-26",
+    "venueId": "142",
+    "venueName": "L'Oratorio",
+    "title": "Santo Stefano all'Oratorio",
+    "date": "2026-12-26",
+    "time": null,
+    "description": "A special Santo Stefano (St. Stephen's Day) evening at L'Oratorio, announced on the venue's Instagram with a date but no further details.",
+    "source": "https://www.instagram.com/p/DhSSKRZiA-M/"
   },
   {
     "id": "ig_DhNAQe6IbW1_2026-12-26",
@@ -448,6 +428,26 @@
     "time": null,
     "description": "A New Year's Eve celebration at Nonna Pia, with the event teased on social media ahead of the holiday.",
     "source": "https://www.instagram.com/p/DhNyWcxDXXw/"
+  },
+  {
+    "id": "ig_DhTHVWZxfgC_2026-12-31",
+    "venueId": "94",
+    "venueName": "Ruma",
+    "title": "New Year's Eve Karaoke All Day",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "Ruma is celebrating New Year's Eve with karaoke all day long, with a toast to the new year.",
+    "source": "https://www.instagram.com/reel/DhTHVWZxfgC/"
+  },
+  {
+    "id": "ig_DhTOLRfFNSe_2026-12-31",
+    "venueId": "446",
+    "venueName": "Bianca Trattoria",
+    "title": "New Year's Eve dinner with special menu",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "Bianca Trattoria serves dinner only on New Year's Eve, with a special Capodanno menu.",
+    "source": "https://www.instagram.com/p/DhTOLRfFNSe/"
   },
   {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
