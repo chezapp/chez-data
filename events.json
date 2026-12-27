@@ -1,35 +1,5 @@
 [
   {
-    "id": "ig_Dgz80JNhTnv_2026-12-26",
-    "venueId": "110",
-    "venueName": "Casa Matti",
-    "title": "Santo Stefano Dinner Menu",
-    "date": "2026-12-26",
-    "time": null,
-    "description": "A special St. Stephen's Day menu at Casa Matti, with potato and leek terrine, tortellini in broth, roast guinea fowl with cauliflower, and panettone, zabaione and chocolate, for €55 per person, with bookings open.",
-    "source": "https://www.instagram.com/p/Dgz80JNhTnv/"
-  },
-  {
-    "id": "ig_DhSSKRZiA-M_2026-12-26",
-    "venueId": "142",
-    "venueName": "L'Oratorio",
-    "title": "Santo Stefano all'Oratorio",
-    "date": "2026-12-26",
-    "time": null,
-    "description": "A special Santo Stefano (St. Stephen's Day) evening at L'Oratorio, announced on the venue's Instagram with a date but no further details.",
-    "source": "https://www.instagram.com/p/DhSSKRZiA-M/"
-  },
-  {
-    "id": "ig_DhNAQe6IbW1_2026-12-26",
-    "venueId": "75",
-    "venueName": "Ultimo Banco",
-    "title": "Tombola & Quizzettone",
-    "date": "2026-12-26",
-    "time": "18:00",
-    "description": "An afternoon and evening of tombola, a quiz, cotillion, prizes and drinks at Ultimo Banco, running from 18:00 to 24:00, with bookings recommended.",
-    "source": "https://www.instagram.com/p/DhNAQe6IbW1/"
-  },
-  {
     "id": "ig_DhP5EbPPwZ-_2026-12-27",
     "venueId": "74",
     "venueName": "Sacro",
@@ -48,6 +18,16 @@
     "time": null,
     "description": "A relaxed old-school brunch with special dishes and DJ fabris_uncle spinning soul and hip hop Christmas vibes.",
     "source": "https://www.instagram.com/p/DhVFYhKmGyH/"
+  },
+  {
+    "id": "ig_Dhan0ESHqgJ_2026-12-27",
+    "venueId": "43",
+    "venueName": "Bar Sogno",
+    "title": "Adriana DJ Set",
+    "date": "2026-12-27",
+    "time": "19:30",
+    "description": "DJ Adriana plays a set at Bar Sogno in Piazza Galeria, 14, from 19:30 to 21:30.",
+    "source": "https://www.instagram.com/p/Dhan0ESHqgJ/"
   },
   {
     "id": "ig_DhNhwJVN_md_2026-12-28",
@@ -160,14 +140,14 @@
     "source": "https://www.instagram.com/p/DgfkhDrDSkY/"
   },
   {
-    "id": "ig_Dg7DZTGiLwe_2026-12-31",
+    "id": "ig_DhadD8hkqWo_2026-12-31",
     "venueId": "24",
     "venueName": "Pastificio San Lorenzo",
-    "title": "New Year's Eve Dinner & Party",
+    "title": "New Year's Eve Cenone at Pastificio San Lorenzo",
     "date": "2026-12-31",
     "time": null,
-    "description": "Pastificio San Lorenzo hosts a New Year's Eve dinner followed by a party.",
-    "source": "https://www.instagram.com/p/Dg7DZTGiLwe/"
+    "description": "A special New Year's Eve dinner (cenone) served on December 31, with the last seats available and bookings made online via the link in the bio.",
+    "source": "https://www.instagram.com/p/DhadD8hkqWo/"
   },
   {
     "id": "ig_DgpUjdMI5Af_2026-12-31",
@@ -200,14 +180,14 @@
     "source": "https://www.instagram.com/p/DgsEWiIIgBF/"
   },
   {
-    "id": "ig_DgvIR4aCEQ6_2026-12-31",
+    "id": "ig_DhZ-1TACKDU_2026-12-31",
     "venueId": "142",
     "venueName": "L'Oratorio",
-    "title": "Capodanno all'italiana at L'Oratorio",
+    "title": "New Year's Eve at L'Oratorio",
     "date": "2026-12-31",
     "time": null,
-    "description": "L'Oratorio's first New Year's Eve celebration, a Capodanno all'italiana party in Trastevere; bookings are made by DM or WhatsApp.",
-    "source": "https://www.instagram.com/p/DgvIR4aCEQ6/"
+    "description": "L'Oratorio teases an announcement about its New Year's Eve event, but the caption gives no details and the image is an old photo rather than a flyer.",
+    "source": "https://www.instagram.com/p/DhZ-1TACKDU/"
   },
   {
     "id": "ig_DguvvOuCNeR_2026-12-31",
@@ -310,16 +290,6 @@
     "source": "https://www.instagram.com/p/DgckYHFCDI9/"
   },
   {
-    "id": "ig_DhN9uQXJb6t_2026-12-31",
-    "venueId": "84",
-    "venueName": "Il Covino",
-    "title": "Il Covino New Year's Eve: The Anti-Cenone",
-    "date": "2026-12-31",
-    "time": "18:00",
-    "description": "A low-key New Year's Eve at Il Covino with a walk-in aperitivo from 18:00, a 21:00 à la carte dinner for 13 tables (reservation required, with a €30 per-person deposit), and lentils and bubbles at midnight.",
-    "source": "https://www.instagram.com/reel/DhN9uQXJb6t/"
-  },
-  {
     "id": "ig_DgsmVsQCNsq_2026-12-31",
     "venueId": "181",
     "venueName": "Bom Bom Bom",
@@ -378,6 +348,16 @@
     "time": "20:30",
     "description": "A New Year's Eve dinner and party at Vinificio, with a 90€ menu (drinks not included), disco/house and 90s Italian soundtrack, and free entry after 23:00 with a guest list.",
     "source": "https://www.instagram.com/p/DgqCID4Jeku/"
+  },
+  {
+    "id": "ig_Dha9HjyikUm_2026-12-31",
+    "venueId": "84",
+    "venueName": "Il Covino",
+    "title": "New Year's Eve Dinner at Il Covino",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "description": "A New Year's Eve dinner with small-producer bottles and a midnight toast of sparkling wine and lentils, served by reservation only (aperitivo from 18:00, dinner from 21:00, 30 € deposit per person, limited to 3 tables indoors).",
+    "source": "https://www.instagram.com/p/Dha9HjyikUm/"
   },
   {
     "id": "ig_Dghpj9HCH1g_2026-12-31",
