@@ -1,25 +1,5 @@
 [
   {
-    "id": "ig_DhNhwJVN_md_2026-12-28",
-    "venueId": "1",
-    "venueName": "Vetro",
-    "title": "Mercante in Fiera with special guests",
-    "date": "2026-12-28",
-    "time": null,
-    "description": "A Mercante in Fiera market day at Vetro on December 28, featuring special guests.",
-    "source": "https://www.instagram.com/p/DhNhwJVN_md/"
-  },
-  {
-    "id": "ig_DhC2jUuGl7m_2026-12-28",
-    "venueId": "42",
-    "venueName": "La Differenza",
-    "title": "The Holy Trinity: DJ set by Lela Xein",
-    "date": "2026-12-28",
-    "time": "17:00",
-    "description": "A DJ set by Lela Xein at La Differenza, part of 'The Holy Trinity' with 180 Grammi pizzeria romana and Retrobottega, running from 17:00 to 22:00.",
-    "source": "https://www.instagram.com/p/DhC2jUuGl7m/"
-  },
-  {
     "id": "ig_Dgae496NAss_2026-12-30",
     "venueId": "392",
     "venueName": "Duc des Lombards",
@@ -70,14 +50,14 @@
     "source": "https://www.instagram.com/p/DgayhhRjGG1/"
   },
   {
-    "id": "ig_DgvGoDkDW25_2026-12-31",
+    "id": "ig_Dhf-EqoqakD_2026-12-31",
     "venueId": "59",
     "venueName": "Semi di Vino",
     "title": "Capodanno Divino",
     "date": "2026-12-31",
     "time": null,
-    "description": "A New Year's Eve dinner at Semi di Vino with natural wines, divine dishes, and good company, with the menu revealed in the post and bookings via DM.",
-    "source": "https://www.instagram.com/p/DgvGoDkDW25/"
+    "description": "A New Year's Eve dinner at the wine bar with a 10% discount on the whole wine cellar, with only a few spots left and bookings via DM.",
+    "source": "https://www.instagram.com/reel/Dhf-EqoqakD/"
   },
   {
     "id": "ig_Dgc05w9iDLC_2026-12-31",
@@ -230,6 +210,16 @@
     "source": "https://www.instagram.com/p/DhTOLRfFNSe/"
   },
   {
+    "id": "ig_Dhf03WLK37f_2026-12-31",
+    "venueId": "144",
+    "venueName": "Bauhaus",
+    "title": "New Year's Eve at /BAUHAUS",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "/BAUHAUS hosts a New Year's Eve celebration, part of its holiday schedule from December 28 to January 6.",
+    "source": "https://www.instagram.com/p/Dhf03WLK37f/"
+  },
+  {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
     "venueId": "393",
     "venueName": "Le Baiser Salé",
@@ -238,6 +228,26 @@
     "time": "00:00",
     "description": "A Brazilian-style New Year's Eve aftershow at Le Baiser Salé, with Isaías Alves, Beto Ferreira and Bruno Dozzi playing samba, beats and contemporary electroacoustic grooves from midnight.",
     "source": "https://www.instagram.com/p/DgaFoTNhN0b/"
+  },
+  {
+    "id": "ig_Dhf-H36pJdb_2026-12-31",
+    "venueId": "101",
+    "venueName": "Frissón",
+    "title": "DJ Set with BabyBass & Friends",
+    "date": "2026-12-31",
+    "time": "08:30",
+    "description": "BabyBass & Friends take over the music from the morning on New Year's Eve, with lunch service running until 15:00.",
+    "source": "https://www.instagram.com/p/Dhf-H36pJdb/"
+  },
+  {
+    "id": "ig_DhfmfukAZGA_2026-12-31",
+    "venueId": "4",
+    "venueName": "Cecafumo",
+    "title": "New Year's Eve Toast at Cecafumo",
+    "date": "2026-12-31",
+    "time": "15:00",
+    "description": "A New Year's Eve gathering with bubbles, special wine pouring, and friends, held from 3 to 7 pm at the Cecafumo wine bar in Rome.",
+    "source": "https://www.instagram.com/p/DhfmfukAZGA/"
   },
   {
     "id": "ig_DgkI5crl5x9_2026-12-31",
@@ -328,16 +338,6 @@
     "time": "21:00",
     "description": "A New Year's Eve dinner with small-producer bottles and a midnight toast of sparkling wine and lentils, served by reservation only (aperitivo from 18:00, dinner from 21:00, 30 € deposit per person, limited to 3 tables indoors).",
     "source": "https://www.instagram.com/p/Dha9HjyikUm/"
-  },
-  {
-    "id": "ig_Dghpj9HCH1g_2026-12-31",
-    "venueId": "144",
-    "venueName": "Bauhaus",
-    "title": "NYE27: New Year's Eve Dinner & Party",
-    "date": "2026-12-31",
-    "time": "21:00",
-    "description": "A New Year's Eve dinner at Bauhaus followed by a free-entry party with Giorgio Gigli and / B Soundsystem, with an Audiotec* selection, to welcome 2027.",
-    "source": "https://www.instagram.com/p/Dghpj9HCH1g/"
   },
   {
     "id": "ig_DgX2QYqiTjR_2026-12-31",
