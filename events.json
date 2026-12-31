@@ -1,25 +1,5 @@
 [
   {
-    "id": "ig_Dgae496NAss_2026-12-30",
-    "venueId": "392",
-    "venueName": "Duc des Lombards",
-    "title": "Funky New Year's Celebration (3rd Edition) with China Moses & Friends",
-    "date": "2026-12-30",
-    "time": "19:00",
-    "description": "China Moses and surprise guests headline the third edition of the Funky New Year's Celebration, running December 30-31, 2026, with doors at 18:00.",
-    "source": "https://www.instagram.com/p/Dgae496NAss/"
-  },
-  {
-    "id": "ig_DhiVsKTNm_X_2026-12-30",
-    "venueId": "43",
-    "venueName": "Bar Sogno",
-    "title": "Anticapodanno – Vinyl DJ Set",
-    "date": "2026-12-30",
-    "time": "19:00",
-    "description": "A vinyl DJ set by Jhony at Bar Sogno on the 30th, as the bar toasts the year's end while closed on the 31st and 1st.",
-    "source": "https://www.instagram.com/p/DhiVsKTNm_X/"
-  },
-  {
     "id": "ig_DgX5IX1mRDA_2026-12-31",
     "venueId": "29",
     "venueName": "Osteria della Parola",
@@ -58,16 +38,6 @@
     "time": null,
     "description": "A New Year's Eve dinner at Caligola Osteria Sincera with a set menu ending in a midnight toast with lentils and cotechino, priced at €80 per person, drinks not included.",
     "source": "https://www.instagram.com/p/DgayhhRjGG1/"
-  },
-  {
-    "id": "ig_Dhf-EqoqakD_2026-12-31",
-    "venueId": "59",
-    "venueName": "Semi di Vino",
-    "title": "Capodanno Divino",
-    "date": "2026-12-31",
-    "time": null,
-    "description": "A New Year's Eve dinner at the wine bar with a 10% discount on the whole wine cellar, with only a few spots left and bookings via DM.",
-    "source": "https://www.instagram.com/reel/Dhf-EqoqakD/"
   },
   {
     "id": "ig_Dgc05w9iDLC_2026-12-31",
@@ -240,6 +210,26 @@
     "source": "https://www.instagram.com/reel/DhilrXhIRaO/"
   },
   {
+    "id": "ig_DhlPwzRk0Jn_2026-12-31",
+    "venueId": "445",
+    "venueName": "Osteria Fernanda",
+    "title": "San Silvestro New Year's Eve Dinner",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "Osteria Fernanda is open for dinner only on New Year's Eve, serving a special San Silvestro menu (closed at lunch).",
+    "source": "https://www.instagram.com/p/DhlPwzRk0Jn/"
+  },
+  {
+    "id": "ig_DhkzHpponZC_2026-12-31",
+    "venueId": "455",
+    "venueName": "CasaMora",
+    "title": "New Year's Eve at CasaMora",
+    "date": "2026-12-31",
+    "time": null,
+    "description": "CasaMora teases a special night for tomorrow, New Year's Eve, with champagne and sparkling wines on display, though no details are given.",
+    "source": "https://www.instagram.com/p/DhkzHpponZC/"
+  },
+  {
     "id": "ig_DgaFoTNhN0b_2026-12-31",
     "venueId": "393",
     "venueName": "Le Baiser Salé",
@@ -298,6 +288,16 @@
     "time": "18:00",
     "description": "A special New Year's Eve evening at CopperBay with champagne cocktails, Homer Lobster rolls, and three exclusive tiramisu variations, open from 6pm to 2am by reservation.",
     "source": "https://www.instagram.com/p/DgckYHFCDI9/"
+  },
+  {
+    "id": "ig_DhlKZ4ZGtHT_2026-12-31",
+    "venueId": "59",
+    "venueName": "Semi di Vino",
+    "title": "Capodanno Divino",
+    "date": "2026-12-31",
+    "time": "19:00",
+    "description": "A New Year's Eve evening at the wine shop, starting at 7 PM at the counter, with a selection of bottles and 10% off the whole cellar.",
+    "source": "https://www.instagram.com/p/DhlKZ4ZGtHT/"
   },
   {
     "id": "ig_DgsmVsQCNsq_2026-12-31",
@@ -418,6 +418,16 @@
     "time": "12:00",
     "description": "A final all-day party with a special brunch menu and sound by Frissón, marking the end of the holidays.",
     "source": "https://www.instagram.com/p/Dhhud9XmC-r/"
+  },
+  {
+    "id": "ig_DhkkQoNAFuy_2027-01-06",
+    "venueId": "44",
+    "venueName": "Anni e Bicchieri",
+    "title": "Wine, Small Plates & Tombola Night with Nonna Pia",
+    "date": "2027-01-06",
+    "time": "12:00",
+    "description": "A Befana-day celebration at Anni e Bicchieri in Garbatella, with wine, small plates by guest chef Matteo Militello of Nonna Pia, prize tombola, toasts, and a DJ set by Claudia Tucci with a special guest, from 12:00 to 22:00.",
+    "source": "https://www.instagram.com/p/DhkkQoNAFuy/"
   },
   {
     "id": "ig_Dghl59DqwIV_2027-01-19",
